@@ -17,7 +17,7 @@
 
 ---
 
-## ⚡ The shift
+## The shift
 
 > **Software used to be written line by line. Now it is described, built by AI agents, and verified by tests and evals.**
 > The scarce skill is no longer typing code. It is **knowing exactly what to build, setting the guardrails, and proving the result is right.**
@@ -42,113 +42,120 @@ That is how I work. I turn a business problem into a clear spec, let AI agents d
 
 ---
 
-## 🧠 What I build with AI
+## What I build with AI
 
 *I love building with AI because it turns "what if…" into a working product. Every project below started with one clear idea. I designed the product and its guardrails, AI did the heavy lifting, and tests proved the result.*
 
----
+<br/>
 
-### 🤝 ParCare
-**An AI companion that connects families, without watching them.**
+### 01 &nbsp;/&nbsp; ParCare
+*An AI companion that connects families, without watching them.*
 
 Families living apart worry about an ageing parent, and cameras and trackers feel like surveillance. ParCare gives the adult child and the parent each their own app. The child stays part of the parent's day, and the parent decides what is shared.
 
-✨ **AI at work:** Gemini reads a described day and turns it into check-ins. It also understands the parent's own replies, and 11 companion personas always say they are an AI.  
-🛡️ **Guardrails:** consent first, no diagnosis, and the app never calls anyone.  
-🏆 **Proof:** 273 unit and 65 end-to-end tests, 100% precision and recall on the AI evaluation, WCAG 2.1 AA accessible.  
-🧰 **Built with:** Next.js · Supabase · Gemini · Claude Code
+> **The AI** &nbsp;—&nbsp; Gemini reads a described day and turns it into check-ins. It also understands the parent's own replies, and 11 companion personas always say they are an AI.  
+> **The guardrails** &nbsp;—&nbsp; Consent first, no diagnosis, and the app never calls anyone.  
+> **The proof** &nbsp;—&nbsp; 273 unit and 65 end-to-end tests, 100% precision and recall on the AI evaluation, WCAG 2.1 AA accessible.
 
-📁 [Code](./parcare/app) · 📄 [README](./parcare/README2.0.md) · 📊 [Deck](./parcare/ParCare_Capstone_Deck_v3.pptx) · 🎬 [Demo video](./parcare/ParCare_demo_both_apps.mp4)
+`Next.js` `Supabase` `Gemini` `Claude Code`
 
----
+[Code](./parcare/app) &nbsp;·&nbsp; [README](./parcare/README2.0.md) &nbsp;·&nbsp; [Deck](./parcare/ParCare_Capstone_Deck_v3.pptx)
 
-### 🩺 Product Rule Doctor
-**A team of AI agents that diagnoses Salesforce CPQ rules.**
+<br/>
+
+### 02 &nbsp;/&nbsp; Product Rule Doctor
+*A team of AI agents that diagnoses Salesforce CPQ rules.*
 
 When a CPQ product rule misbehaves, an admin has to check many connected records by hand. Type `/rule-doctor` and a rule name to get a plain-English diagnosis: what the rule does, what's broken, and how to fix it.
 
-✨ **AI at work:** one agent reads the rule and everything connected to it, Python runs 12 checks, and a second agent rejects any sentence the data doesn't prove.  
-🛡️ **Guardrails:** read only, and Python makes the judgements while the AI explains them.  
-🏆 **Proof:** 15/15 test checks passed, and 3 out of 3 planted errors were caught.  
-🧰 **Built with:** Claude Code skills & sub-agents · Salesforce CLI · Python
+> **The AI** &nbsp;—&nbsp; One agent reads the rule and everything connected to it, Python runs 12 checks, and a second agent rejects any sentence the data doesn't prove.  
+> **The guardrails** &nbsp;—&nbsp; Read only. Python makes the judgements, and the AI explains them.  
+> **The proof** &nbsp;—&nbsp; 15/15 test checks passed, and 3 out of 3 planted errors were caught.
 
-📁 [Project](./product-rule-doctor)
+`Claude Code` `Sub-agents` `Salesforce CLI` `Python`
 
----
+[Project](./product-rule-doctor)
 
-### 💰 WealthWise
-**An AI investment coach that knows its limits.**
+<br/>
+
+### 03 &nbsp;/&nbsp; WealthWise
+*An AI investment coach that knows its limits.*
 
 An investor's goals, risk profile and portfolio usually sit in different places. WealthWise brings them together, and an AI Coach explains what they mean for that investor.
 
-✨ **AI at work:** the Coach gives personal, educational guidance from the investor's own data.  
-🛡️ **Guardrails:** a disclaimer on every answer, no product recommendations, and the Admin sees only aggregate data.  
-🧰 **Built with:** Base44 · LLM functions · role-based access
+> **The AI** &nbsp;—&nbsp; The Coach gives personal, educational guidance from the investor's own data.  
+> **The guardrails** &nbsp;—&nbsp; A disclaimer on every answer, no product recommendations, and the Admin sees only aggregate data.
 
-📄 [Process doc](./wealthwise/WealthWise%201%20Pager-process%20documents.docx) · 📄 [Prompts](./wealthwise/prompt%20document-group%206-wealthwise%20app.docx) · 🎬 [Walkthrough](./wealthwise/app%20screens-2min%20video-compressed.mp4)
+`Base44` `LLM functions` `Role-based access`
 
----
+[Process doc](./wealthwise/WealthWise%201%20Pager-process%20documents.docx) &nbsp;·&nbsp; [Prompts](./wealthwise/prompt%20document-group%206-wealthwise%20app.docx)
 
-### 🌙 Meri Kahani
-**Bedtime stories where your child is the hero, in your own language.**
+<br/>
+
+### 04 &nbsp;/&nbsp; Meri Kahani
+*Bedtime stories where your child is the hero, in your own language.*
 
 Parents enter a few details and get a warm, personal story or rhyming poem in English, Hindi or Marathi, set in a familiar Indian world.
 
-✨ **AI at work:** Gemini writes a new story every night, which parents can read, listen to, or share on WhatsApp.  
-🛡️ **Guardrails:** no sign-up, API keys stay on the server, and a safety and privacy plan is written down.  
-🧰 **Built with:** Next.js · Gemini API · Vercel
+> **The AI** &nbsp;—&nbsp; Gemini writes a new story every night, which parents can read, listen to, or share on WhatsApp.  
+> **The guardrails** &nbsp;—&nbsp; No sign-up, API keys stay on the server, and a safety and privacy plan is written down.
 
-📁 [Code](./meri-kahani) · 📄 [Product docs](./meri-kahani/docs)
+`Next.js` `Gemini API` `Vercel`
 
----
+[Code](./meri-kahani) &nbsp;·&nbsp; [Product docs](./meri-kahani/docs)
 
-### 📌 Feedback Wall
-**A live feedback board, designed first and then built by AI.**
+<br/>
+
+### 05 &nbsp;/&nbsp; Feedback Wall
+*A live feedback board, designed first and then built by AI.*
 
 Anyone can post a short note, and it appears instantly for everyone watching.
 
-✨ **AI at work:** I wrote the product spec, API contract and security rules, and Claude Code built the app from them.  
-🏆 **Proof:** 42 automated tests, rate limiting and security headers.  
-🧰 **Built with:** React · Express · live updates (SSE) · SQLite
+> **The AI** &nbsp;—&nbsp; I wrote the product spec, API contract and security rules, and Claude Code built the app from them.  
+> **The proof** &nbsp;—&nbsp; 42 automated tests, rate limiting and security headers.
 
-📁 [Code](./feedback-wall) · 📄 [Docs](./feedback-wall/docs/PRODUCT_AND_TECHNICAL_DOCUMENTATION.md)
+`React` `Express` `Server-Sent Events` `SQLite`
 
----
+[Code](./feedback-wall) &nbsp;·&nbsp; [Docs](./feedback-wall/docs/PRODUCT_AND_TECHNICAL_DOCUMENTATION.md)
 
-### ⚙️ Five AI prototypes
-**Five business problems, each solved with one well-designed prompt.**
+<br/>
+
+### 06 &nbsp;/&nbsp; Five AI prototypes
+*Five business problems, each solved with one well-designed prompt.*
 
 In each one, the AI has one clear job and a person makes the final call when the AI is unsure.
 
-☀️ **SunQuote AI:** instant solar installation quotes; unsure cases go to an engineer.  
-🎫 **Ticket Triage:** sorts Salesforce support tickets and suggests the first step.  
-📝 **GradeX:** two AI graders and a moderator, with confidence for each answer point.  
-💡 **SparkBox:** turns rough employee ideas into clear proposals.  
-🧾 **InvoiceIQ:** checks invoices against purchase orders and explains every flag.
+> **SunQuote AI** &nbsp;—&nbsp; Instant solar installation quotes; unsure cases go to an engineer.  
+> **Ticket Triage** &nbsp;—&nbsp; Sorts Salesforce support tickets and suggests the first step.  
+> **GradeX** &nbsp;—&nbsp; Two AI graders and a moderator, with confidence for each answer point.  
+> **SparkBox** &nbsp;—&nbsp; Turns rough employee ideas into clear proposals.  
+> **InvoiceIQ** &nbsp;—&nbsp; Checks invoices against purchase orders and explains every flag.
 
-🧰 **Built with:** Base44 · Claude · Llama 3.1 (Groq)
+`Base44` `Claude` `Llama 3.1 (Groq)`
 
 ---
 
-## 🔍 AI-powered research & strategy
+## AI-powered research & strategy
 
-### 🧭 Consumer Persona Research
-**Flight booking on travel apps.**
+### 07 &nbsp;/&nbsp; Consumer Persona Research
+*Flight booking on travel apps.*
 
 A real user interview, analysed with Claude. Each insight is marked as real or inferred, and AI-made profiles are clearly labelled.
 
-📄 [Persona report](./Assignment1_Consumer_Persona.docx)
+[Persona report](./Assignment1_Consumer_Persona.docx)
 
-### 📈 Market Intelligence: Lovable.dev
-**What's holding back a fast-growing AI app builder?**
+<br/>
+
+### 08 &nbsp;/&nbsp; Market Intelligence: Lovable.dev
+*What's holding back a fast-growing AI app builder?*
 
 Six AI-assisted research steps led to one key finding: about 8M users but only about 180K paying (under 3%). Every recommendation ties back to it.
 
-📄 [Report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) · 📊 [Deck](./Lovable_Market_Intelligence_Presentation.pdf) · 📄 [Prompts](./MiniProject_AI_Prompts_Documentation.pdf)
+[Report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) &nbsp;·&nbsp; [Deck](./Lovable_Market_Intelligence_Presentation.pdf) &nbsp;·&nbsp; [Prompts](./MiniProject_AI_Prompts_Documentation.pdf)
 
 ---
 
-## 🛠️ My AI toolkit
+## My AI toolkit
 
 | Layer | What I use |
 |---|---|
@@ -159,7 +166,7 @@ Six AI-assisted research steps led to one key finding: about 8M users but only a
 | **Enterprise** | Salesforce CPQ (bundles, product & price rules, lookup queries, quote templates), Apex, LWC, Flows, SOQL |
 | **Research** | Perplexity, SimilarWeb, SEMrush, Gamma, AI-assisted synthesis with evidence tagging |
 
-## 🧭 Principles I build by
+## Principles I build by
 
 1. **Spec before prompt.** Clear scope, roles and guardrails come before any code.
 2. **AI does one job well.** It has a narrow scope and shows when it is unsure.
