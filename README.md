@@ -1,193 +1,204 @@
-# Pravin — AI Product Management Portfolio
+<div align="center">
 
-**Aspiring AI Product Manager**
+# Pravin Chandurkar
+
+### Salesforce CPQ Developer · AI Product Management
+
+Salesforce developer building **AI-assisted products and tools**, from research and product specs through to working, tested software.
+AI-Powered Product Design and Management, **IIT Madras** · Salesforce Certified Administrator · Platform Developer I
+
+[Salesforce Trailblazer](https://www.salesforce.com/trailblazer/pravin22)
+
+</div>
 
 ---
 
 ## About
 
-I work at the intersection of enterprise technology and AI-driven product strategy. My approach to product problems is research-led: combine real user data with AI-assisted synthesis, hold every finding to a real-vs-synthetic standard, and arrive at recommendations precise enough to act on.
+I work where enterprise technology meets AI-driven product strategy. Every project here follows the same discipline:
 
-This portfolio is updated as new projects are completed. **Eight projects** are live below, spanning consumer research, market intelligence, and applied product architecture — each executed end-to-end with the rigor expected of a strategy function inside a product organization.
-
-**Connect:** [LinkedIn](#) · [Email](#)
-
----
-
-## Project 1 — Consumer Persona Research
-### Flight Booking Behavior on OTA Platforms (Goibibo / MakeMyTrip)
-
-**What it is:** A qualitative consumer research project studying flight booking behavior on the Nagpur–Bangalore route, using a real interview as primary data and AI-assisted synthesis to extend it into a complete, evidence-based consumer persona.
-
-**Process:**
-- Conducted a real structured interview (45 minutes) on booking behavior, pain points, and decision triggers
-- Used Claude AI to extract insights from the transcript, tagged as REAL vs IMPLIED
-- Synthesized 2 additional realistic traveler profiles to stress-test the findings (clearly labeled AI SYNTHESIS)
-- Consolidated into one final persona — **Kavya Iyer** — anchored in real data, extended with AI synthesis
-- Documented every prompt used at every stage
-
-**Key Skill Demonstrated:** Distinguishing real user data from AI-generated extension — critical for any PM using AI in research, where over-trusting synthetic data is a common and costly mistake.
-
-📄 [View Full Persona Report](./Assignment1_Consumer_Persona.docx)
+- **Spec before build.** I define scope, roles, guardrails and the data model before any code or prompt is written.
+- **Real vs. synthetic data, always labelled.** Research findings are tagged by evidence level, and demo apps use only fictional data.
+- **AI with a human in the loop.** AI features are scoped to one clear job, show when they are unsure, and leave the final decision to a person.
+- **Tested and documented.** Automated tests, evaluation sets, prompt logs and honest notes on known limits.
 
 ---
 
-## Project 2 — Market Intelligence Report
-### Lovable.dev — AI App Builder Market & Competitive Analysis
+## Projects at a glance
 
-**What it is:** A full market and competitive intelligence report on Lovable.dev, the fastest-growing software company in history by ARR velocity ($0 to $200M ARR in 11 months). Covers company background, product strategy, digital strategy, ecosystem, competitive landscape, and product manager recommendations.
-
-**Process — 6 research phases, each independently sourced and documented:**
-1. **Company Background** — Founders, $882.5M funding history, business model
-2. **Product Analysis** — Jobs-to-be-done framing, feature differentiation vs Cursor/Replit
-3. **Digital Strategy** — SimilarWeb traffic data: 98.94M visits, 67% direct traffic, geographic trends
-4. **Ecosystem & Growth** — 13+ MCP connectors, 7 partner programs, platform strategy
-5. **Competitive Analysis** — 5-competitor comparison (Cursor, Replit, Bolt.new, Bubble, Webflow) with positioning map
-6. **PM Recommendations** — 6 data-backed recommendations, prioritized P0/P1, each tied to a measurable success metric
-
-**The Central Finding:** Lovable has 8 million users but only 180,000 paying subscribers — a sub-3% free-to-paid conversion rate. Every recommendation in the report traces back to fixing this single metric, rather than treating each finding as an isolated observation.
-
-**Tools Used:** Perplexity AI (research), SimilarWeb (traffic data), SEMrush (SEO, free-tier substitute for SpyFu), Claude AI (synthesis), Gamma (presentation)
-
-**Key Skill Demonstrated:** Synthesizing six independent research threads into one strategic narrative — the PM skill of finding the single root problem that explains the most data, rather than producing a list of disconnected facts.
-
-📄 [View Full Market Intelligence Report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf)
-📊 [View Presentation](./Lovable_Market_Intelligence_Presentation.pdf)
-📄 [View AI Prompt Documentation](./MiniProject_AI_Prompts_Documentation.pdf)
+| # | Project | Type | Stack / tools | Folder |
+|---|---|---|---|---|
+| 1 | [**ParCare**](#1-parcare-parent-connect-app) | Capstone app (team) | Next.js, TypeScript, Supabase, Gemini, Claude Code | [`parcare/`](./parcare) |
+| 2 | [**Product Rule Doctor**](#2-product-rule-doctor-ai-diagnostic-for-salesforce-cpq) | AI agent for Salesforce CPQ | Claude Code, Salesforce CLI, Python | [`product-rule-doctor/`](./product-rule-doctor) |
+| 3 | [**WealthWise**](#3-wealthwise-ai-personal-investment-advisor) | AI product (team) | Base44, LLM | [`wealthwise/`](./wealthwise) |
+| 4 | [**Meri Kahani**](#4-meri-kahani-personalised-bedtime-stories) | AI web app | Next.js, Gemini API, Vercel | [`meri-kahani/`](./meri-kahani) |
+| 5 | [**Feedback Wall**](#5-feedback-wall-real-time-feedback-board) | Full-stack web app | React, Express, SSE, SQLite | [`feedback-wall/`](./feedback-wall) |
+| 6 | [**Consumer Persona Research**](#6-consumer-persona-research) | Product research | Interview + Claude | [Report](./Assignment1_Consumer_Persona.docx) |
+| 7 | [**Lovable.dev Market Intelligence**](#7-market-intelligence-report-lovabledev) | Market & competitive analysis | Perplexity, SimilarWeb, SEMrush, Gamma | [Report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) |
+| 8 | [**AI Workflow Prototypes**](#8-ai-workflow-prototypes) | 5 rapid prototypes | Base44, Claude, Groq | – |
 
 ---
 
-## Project 3 — SunQuote AI
-### Solar Panel Installation Quotation Manager
+## Featured projects
 
-**What it is:** An AI-powered quotation management tool for solar panel installation businesses. Automates system sizing, feasibility checking, and cost estimation — reducing what typically takes a site engineer days into an instant, transparent first-pass assessment.
+### 1. ParCare: Parent-Connect App
+**Capstone project, Product Management with AI (IIT Madras), Group 6**
 
-**Process:**
-- Mapped the manual quotation workflow (customer enquiry → feasibility check → cost estimation → leadership approval → sent) into a structured 4-layer architecture — Frontend, API, Backend, Database
-- Designed role-based access control across 3 user types — Sales, Site Engineer, Manager — each restricted to their own workflow and data visibility, with no cross-role access
-- Built an AI layer that estimates system size (kW), cost (with subsidy), and feasibility from customer inputs (electricity bill, roof type, roof area, shading conditions)
-- Implemented a confidence-based safety mechanism — low-confidence cases are automatically flagged and routed to a human Site Engineer instead of the AI silently guessing
-- Iteratively tested and fixed access-control and status-transition bugs across each user role before finalizing
+> *Connect, don't monitor.*
 
-**Key Skill Demonstrated:** Applying a structured product architecture (RBAC + AI validation discipline) to a real business workflow — not just prompting an AI tool to generate an app, but deliberately designing where AI should make autonomous decisions and where it must defer to a human.
+**Problem.** Many Indian families live apart. Adult children worry about a parent living alone in another city. The tools available either feel like surveillance (cameras, trackers) or are built only for emergencies.
 
-🔗 [Live Demo](https://tidy-solar-quote-flow.base44.app)
+**Solution.** Two phone web apps, one for the child and one for the parent, built around the **parent's consent**:
+- The parent chooses each check-in, its time, and whether the child sees the answer.
+- The child gets a daily digest that quotes the parent's own words.
+- If check-ins go unanswered, the child gets a factual alert. The app never calls anyone.
 
----
+**Highlights**
+- **AI day reader (Gemini):** turns a free-text description of the parent's day into a list of check-ins. On a 36-item evaluation set it scored **100% precision and 100% recall**, and a deterministic mock is used when no key is set.
+- **AI companion:** 11 companion personas, each one stating that it is **an AI voice, not a person**.
+- **Accessible design:** voice input, read-aloud, big buttons, and no password for the parent.
+- **17 product guardrails**, such as consent first and no diagnosis, enforced through the build spec.
+- **Quality:** 273 unit tests and 65 end-to-end tests (Playwright), a WCAG 2.1 AA accessibility scan, and a security and secrets audit.
+- **Research base:** 11 primary interviews across 8 households, with anonymised respondent codes and every finding tagged Real / Inferred / Synthesized.
 
-## Project 4 — Ticket Triage Assistant
-### AI-Powered Salesforce Support Ticket Categorization & Effort Estimation
+**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Supabase (PostgreSQL, row-level security) · Google Gemini · Web Push · Vercel · GitHub Actions
+**How it was built:** the team acted as product managers and Claude Code as the engineer. The work was split into small approved slices, and all prompts were logged with their decisions and test results.
 
-**What it is:** An AI-powered triage tool that takes a raw support ticket description and instantly returns its category, estimated resolution effort, priority level, recommended first troubleshooting step, and a draft response — replacing inconsistent manual triage with a repeatable, pattern-grounded process.
-
-**Process:**
-- Documented the manual triage workflow support leads actually follow — category → effort estimate → priority → first action → response
-- Built a Claude AI project trained on a knowledge base of real resolved-ticket patterns (Configuration Change, Apex/Code Bug, Integration Issue, Data Fix, Training/How-To)
-- Validated the model's output against known past tickets before treating any estimate as reliable
-- Converted the validated logic into a working artifact, then into a deployed end-to-end application
-- Instructed the system to flag low-confidence classifications explicitly rather than presenting a guess as certain
-
-**Key Skill Demonstrated:** Taking a validated AI reasoning process — not just a prompt — and turning it into a structured, repeatable tool. Estimates are grounded in documented past patterns rather than the model's untethered judgment, which is the difference between an AI feature and an AI feature you can actually trust in production.
-
-🔗 [Live Demo](https://capable-triage-flow-desk.base44.app)
+📁 [Code](./parcare/app) · 📄 [Project README](./parcare/README2.0.md) · 📊 [Capstone deck](./parcare/ParCare_Capstone_Deck_v3.pptx) · 📄 [Marketing strategy](./parcare/ParCare_Marketing_Strategy_execution_plan_v4.pdf) · 📄 [Persona research](./parcare/Consumer_Segment_Analysis_Persona_v3.docx) · 🎬 [Demo video](./parcare/ParCare_demo_both_apps.mp4)
 
 ---
 
-## Project 5 — GradeX
-### AI-Powered Multi-Evaluator Answer Grading System
+### 2. Product Rule Doctor: AI Diagnostic for Salesforce CPQ
 
-**What it is:** An AI-powered answer evaluation tool that grades a student's response against a rubric using two independent AI evaluators, then reconciles their scores through a moderator pass — flagging low-confidence checkpoints for human review instead of trusting a single AI's grade blindly.
+**Problem.** When a Salesforce CPQ product rule misbehaves, an admin has to check the rule, its conditions, actions, configuration rules, options and features by hand. Many "rule errors" are actually caused by settings somewhere else.
 
-**Process:**
-- Studied a real-world AI exam evaluation system design and identified the core gap: single-model AI grading has no way to signal when its own judgment is uncertain
-- Designed a three-call evaluation pipeline — two independent evaluators score the same answer against rubric checkpoints without seeing each other's output, then a moderator model compares both and assigns per-checkpoint confidence (high/low)
-- Built the app on Base44 with Groq (Llama 3.1 8B Instant) powering all three evaluation calls, using role-differentiated system prompts to simulate independent grading
-- Structured output as a checkpoint-level breakdown rather than a single opaque score — surfacing exactly where a human reviewer should double-check the AI's grading versus where it can be trusted
-- Documented the prototype's current limitation honestly — both evaluators run on the same underlying model, simulating independence via prompt design rather than true model diversity
+**Solution.** A **read-only** diagnostic. You run `/rule-doctor <rule name>`, and it returns a plain-English report: what the rule does, what is fine, what is broken, the most likely cause and a suggested fix. It never changes anything in Salesforce.
 
-**Key Skill Demonstrated:** Designing confidence-aware AI systems — where the product surfaces its own uncertainty instead of presenting every output as equally reliable. This is the same human-in-the-loop discipline applied in Project 3 and Project 4, now applied to a grading/evaluation context.
+**How it works**
 
-🔗 [Live Demo](https://gradex-grade-smart.base44.app)
+| Step | Component | Output |
+|---|---|---|
+| Read | `rule-reader` agent + Python | Rule data, with API names checked by `describe` first |
+| Check | Python script | **12 automated checks** from a signed-off checklist |
+| Draft | Skill | Report in which every bullet cites its evidence |
+| Review | `evidence-checker` agent | Hard stop: blocks any statement not backed by the data |
 
----
+**Results:** the checks script passed 15 of 15 test assertions. The evidence checker blocked all 3 deliberately wrong drafts on the exact line that was wrong.
+**Design principle:** calculations and judgements live in Python. The AI only reads data and explains the results.
 
-## Project 6 — SparkBox
-### AI-Powered Employee Innovation & Suggestion Management Platform
+**Stack:** Claude Code (skills + agents) · Salesforce CLI · Python · Salesforce CPQ. All data is synthetic, from a practice Developer Edition org.
 
-**What it is:** An AI-powered innovation management platform that fixes a common enterprise failure point — employee suggestions that go unread. Employees submit raw, unstructured ideas; AI restructures them into clear proposals; department managers and an innovation lead move them through a defined review-to-implementation pipeline.
-
-**Process:**
-- Identified the three-sided organizational failure this solves: employees can't articulate ideas clearly, managers don't have time to parse unstructured submissions, and leadership has zero visibility into what's being submitted or actioned org-wide
-- Designed role-based access control across 3 user types — Employee, Department Manager, Innovation Head — with Managers strictly isolated to their own department's submissions only
-- Scoped AI to a single, deliberate responsibility: converting a raw submission into a structured proposal (Problem Statement, Proposed Solution, Benefit, Effort Estimate, Cost Estimate) with a stated confidence level — never replacing or hiding the original raw input
-- Mapped a full idea-lifecycle status workflow — Submitted → Under Review → Endorsed/Returned → Approved/Rejected → Implemented — with an Employee-initiated Withdraw path
-- Built the entire application from a single, comprehensive, well-structured prompt on a no-code platform (Base44) rather than iterating with many small piecemeal instructions
-- Validated the role-based access design with named test users across two different departments — confirming true department-level data isolation rather than assuming it worked
-
-**Key Skill Demonstrated:** Designing role-based access control and a deliberate AI-scope boundary *before* writing a single prompt — the product thinking happens ahead of the build tool, not inside it. This is the same human-in-the-loop discipline applied in Project 3, 4, and 5, now applied to an internal enterprise workflow tool.
-
-🔗 [Live Demo](https://sparkbox-idea-flow.base44.app)
+📁 [Project folder and README](./product-rule-doctor)
 
 ---
 
-## Project 7 — InvoiceIQ
-### AI-Powered Vendor Invoice Verification & Approval System
+### 3. WealthWise: AI Personal Investment Advisor
+**Group project (Group 6)**
 
-**What it is:** An AI-powered application that automates vendor invoice verification against purchase orders — replacing a manual, error-prone cross-checking process with automated PO matching, duplicate detection, and AI-generated verification reasoning that a Finance Manager can act on immediately.
+**Problem.** An investor's goals, risk profile and holdings usually live in separate apps, and the advice available is either too generic or too expensive.
 
-**Process:**
-- Identified a real operational bottleneck — accounts teams manually cross-checking every vendor invoice against purchase orders, with inconsistent verification and no structured reasoning passed to the approver
-- Designed role-based access control across 2 user types — Accounts Executive (submits invoices) and Finance Manager (reviews and approves/rejects) — each restricted to their own screens and permissions
-- Mapped a full status workflow — Submitted → AI Verified → Flagged → Approved/Rejected → Paid
-- Scoped AI to a single, deliberate responsibility: matching invoice amount against the referenced PO, detecting duplicate invoice numbers, and generating a plain-language explanation for every flag — so the reviewer gets ready-made reasoning instead of a blind approval request
-- Built the entire application from one comprehensive, structured prompt on Base44, covering entities, roles, workflow, and AI logic in a single pass to minimize costly re-generation cycles
-- Iteratively fixed UI-level issues (notification behavior, branding consistency) through scoped follow-up prompts that explicitly preserved existing functionality rather than risking a full re-build
+**Solution.** An app that links the investor's risk profile, financial goals and portfolio, with an **AI Coach** that gives educational guidance based on that context.
 
-**Key Skill Demonstrated:** Replacing a manual verification step with an AI layer that produces auditable reasoning rather than an opaque score — the same human-in-the-loop discipline applied across Projects 3, 4, 5, and 6, now applied to a finance/procurement workflow. Also demonstrates disciplined, credit-aware prompt engineering on a constrained no-code platform.
+**Highlights**
+- **Two roles:** the Investor uses the full app, while the Admin sees only aggregate statistics, so individual investor data stays private.
+- **Onboarding gate:** a 4-step onboarding (Profile → Risk & Investment → Goals → Existing Investments) must be completed before the dashboard opens.
+- **Responsible AI:** the Coach is limited to education, adds a disclaimer to every answer, and never recommends specific products or securities.
+- **Debugging:** found and fixed an onboarding redirect bug, caused by reading stale session state instead of the saved record.
 
-🔗 [Live Demo](https://smart-invoice-iq.base44.app)
+**Stack:** Base44 (no-code) · LLM backend functions
 
----
-
-## Project 8 — WealthWise
-### AI-Powered Personal Investment Advisor & Portfolio Tracker
-
-**What it is:** An AI-powered personal finance application that connects an investor's risk profile, financial goals, and actual portfolio holdings into one structured system, with an AI Coach that provides personalized, context-aware guidance instead of generic financial advice.
-
-**Process:**
-- Identified a real gap in personal finance management where financial goals, risk profile, and investment holdings typically exist in disconnected systems with no unified view
-- Designed role-based access control across 2 user types — Investor (completes onboarding, tracks financial goals and portfolio, interacts with the AI Coach) and Admin (views only aggregate platform statistics while individual investor data remains completely private)
-- Designed a multi-step onboarding workflow — Personal Profile → Risk & Investment Profile → Financial Goals → Existing Investments — with dashboard access blocked until onboarding is fully completed
-- Scoped the AI Coach to a single, well-defined responsibility: generating educational financial guidance from the investor's stored risk appetite, financial goals, and portfolio summary, with a mandatory disclaimer on every response and no recommendation of specific investment products or securities
-- Diagnosed and resolved a critical navigation bug where completed onboarding incorrectly redirected users back to the disclaimer page — root cause was a stale completion-status check reading outdated session state instead of the persisted user record
-- Verified data persistence by confirming investment and financial goal data remained consistent across page navigation and browser session refresh
-- Documented a known cosmetic limitation instead of hiding it — a display-only inconsistency on a secondary settings page that does not impact data integrity or access-control enforcement
-
-**Key Skill Demonstrated:** Designing an AI feature that delivers genuine, context-aware value instead of acting as a generic chatbot, backed by human-in-the-loop and evidence-based AI design principles. Also demonstrates real-world debugging — tracing a bug to its underlying application-state cause rather than applying a temporary workaround. This is the same human-in-the-loop discipline applied across Projects 3–7, now applied to a personal finance context.
-
-🔗 [Live Demo](https://messy-wealth-wise-flow.base44.app)
+📄 [Process document](./wealthwise/WealthWise%201%20Pager-process%20documents.docx) · 📄 [Prompt document](./wealthwise/prompt%20document-group%206-wealthwise%20app.docx) · 🎬 [App walkthrough (2 min)](./wealthwise/app%20screens-2min%20video-compressed.mp4) · 🎬 [Full demo](./wealthwise/wealthwise%20app-demo-5plus%20mis.mp4)
 
 ---
 
-## What These Projects Demonstrate
+### 4. Meri Kahani: Personalised Bedtime Stories
 
-| Skill | Where It Shows |
+**Problem.** Indian parents want short bedtime stories in their child's **mother tongue**, set in a familiar world and with the child as the hero. Stories like that are hard to find.
+
+**Solution.** A mobile-first website. Parents enter a few details (name, age, favourite things, a value to teach) and get a personalised story or rhyming poem in **English, Hindi or Marathi**. They can read it, listen to it, or share it on WhatsApp.
+
+**Highlights:** a full product document set (PRD with personas, user flow, technical design, safety and privacy, testing, roadmap, decisions log); no sign-up; API keys kept only on the server; friendly error handling when the free AI limit is reached.
+
+**Stack:** Next.js · Google Gemini API · Vercel
+
+📁 [Code](./meri-kahani) · 📄 [Product docs](./meri-kahani/docs)
+
+---
+
+### 5. Feedback Wall: Real-Time Feedback Board
+
+**What it is.** A public "sticky-note board": anyone can post a short note with an optional 1–5 emoji rating, and it appears live for every viewer. No sign-up is needed.
+
+**Highlights**
+- Real-time updates with **Server-Sent Events**, including automatic reconnect.
+- **Secure by default:** shared Zod validation, plain-text rendering, rate limiting and security headers.
+- **42 automated tests** (Vitest + Supertest).
+- Built **spec-first:** the PRD, API contract, data model and security rules were written before implementation with Claude Code.
+
+**Stack:** TypeScript · React 19 · Vite · Tailwind CSS · Express 5 · SQLite (Drizzle ORM) · Zod
+
+📁 [Code and README](./feedback-wall) · 📄 [Product & technical documentation](./feedback-wall/docs/PRODUCT_AND_TECHNICAL_DOCUMENTATION.md)
+
+---
+
+## Research & strategy
+
+### 6. Consumer Persona Research
+**Flight booking behaviour on OTA platforms (Goibibo / MakeMyTrip)**
+
+- A real 45-minute structured interview was used as primary data.
+- Claude extracted insights tagged **REAL vs. IMPLIED**. Two extra traveller profiles were added to stress-test the findings, clearly labelled as AI synthesis.
+- The result is one evidence-based persona, with every prompt documented.
+
+**Skill shown:** separating real user evidence from AI-generated extension.
+
+📄 [Persona report](./Assignment1_Consumer_Persona.docx)
+
+### 7. Market Intelligence Report: Lovable.dev
+**AI app builder: market and competitive analysis**
+
+The report has six independently sourced research phases: company background, product (jobs to be done), digital strategy (SimilarWeb), ecosystem, a 5-competitor analysis with a positioning map, and prioritised PM recommendations.
+
+**Central finding:** about 8M users but about 180K paying subscribers, a **sub-3% free-to-paid conversion**. Every recommendation traces back to that one metric.
+
+**Tools:** Perplexity · SimilarWeb · SEMrush · Claude · Gamma
+
+📄 [Full report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) · 📊 [Presentation](./Lovable_Market_Intelligence_Presentation.pdf) · 📄 [AI prompt documentation](./MiniProject_AI_Prompts_Documentation.pdf)
+
+---
+
+## 8. AI Workflow Prototypes
+
+Rapid prototypes built from structured prompts on Base44. Each one applies the same rules: role-based access designed first, AI given one clearly scoped job, and low-confidence results sent to a human.
+
+| Prototype | Problem | AI design |
+|---|---|---|
+| **SunQuote AI** | Slow solar-installation quotes | Estimates system size, cost and feasibility. Low-confidence cases go to a Site Engineer. 3 roles (Sales, Engineer, Manager) |
+| **Ticket Triage Assistant** | Inconsistent Salesforce support triage | Category, effort, priority, first step and draft reply, based on resolved-ticket patterns and checked against past tickets |
+| **GradeX** | Single-model AI grading can't show uncertainty | Two independent evaluators plus a moderator, with per-checkpoint confidence. The limitation (same base model) is documented |
+| **SparkBox** | Employee ideas go unread | AI turns raw ideas into structured proposals with a stated confidence level. Department-level data isolation was tested |
+| **InvoiceIQ** | Manual invoice vs. purchase-order checks | PO matching and duplicate detection, with a plain-language reason for every flag. Finance Manager approves |
+
+---
+
+## Skills demonstrated
+
+| Area | Evidence |
 |---|---|
-| Real vs AI-synthesized data discipline | Consumer Persona project — REAL/IMPLIED/AI tagging throughout |
-| Structured AI-assisted research at scale | Market Intelligence Report — 6 independent research phases, fully documented |
-| Strategic synthesis | Tracing 6 recommendations back to one root metric (sub-3% conversion) |
-| Applied product architecture design | SunQuote AI — role-based access control and AI confidence-routing built from a mapped business process |
-| Validated, pattern-grounded AI reasoning | Ticket Triage Assistant — estimates grounded in documented past tickets, not untethered model judgment |
-| Confidence-aware AI system design | GradeX — dual-evaluator + moderator pipeline that flags its own uncertainty instead of hiding it |
-| Prompt-first, single-shot product design | SparkBox — full RBAC + AI-scope boundary designed before a single prompt was written, built in one comprehensive prompt |
-| AI as auditable decision-support, not a black box | InvoiceIQ — AI generates plain-language reasoning for every flagged invoice instead of a silent score |
-| Narrative & communication | Translating dense research into a clear, presentation-ready story |
-| Tool fluency | Perplexity, SimilarWeb, SEMrush, Claude, Gamma, Base44 — used deliberately, limitations documented honestly |
+| **Product discovery & research** | ParCare (11 interviews, evidence tagging), Consumer Persona, Lovable.dev analysis |
+| **Product specification** | Spec-first builds: PRDs, guardrails, data models, decision logs (ParCare, Meri Kahani, Feedback Wall) |
+| **Responsible AI design** | Consent-first ParCare, education-only WealthWise Coach, confidence routing in the prototypes |
+| **AI evaluation** | ParCare day reader eval set; Product Rule Doctor answer key and evidence checker |
+| **Agentic AI & tooling** | Claude Code skills and agents, Salesforce CLI, MCP |
+| **Salesforce CPQ** | Product Rule Doctor; bundles, product and price rules, lookup queries, quote templates |
+| **Engineering quality** | Automated unit and end-to-end tests, accessibility and security checks, CI on every push |
+| **Communication** | Capstone deck, marketing strategy, market intelligence report |
 
 ---
 
-## Approach
+<div align="center">
 
-I treat AI as a research and synthesis accelerator, not a shortcut. Every project in this portfolio follows the same discipline: separate real data from AI-generated extension, trace every recommendation back to a measurable problem, and communicate findings the way a strategy team would present them to leadership — clear, evidence-backed, and free of unnecessary complexity.
+**Note:** all demo applications use fictional or synthetic data only.
+This portfolio is updated as new projects are completed.
 
-I am building toward AI Product Management and AI Consulting roles, with a focus on enterprise-grade product strategy.
+</div>
