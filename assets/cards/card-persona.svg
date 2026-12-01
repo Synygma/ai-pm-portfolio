@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="07 Consumer Persona Research: Flight booking on travel apps, analysed with Claude.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5FB"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E11D48" stop-opacity=".16"/><stop offset="1" stop-color="#E11D48" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+  <style>
+    .dash{stroke-dasharray:4 6;animation:d 1.4s linear infinite}
+    .float{animation:f 4s ease-in-out infinite}
+    .ring{animation:r 2.4s ease-out infinite;transform-origin:1000px 140px}
+    @keyframes d{to{stroke-dashoffset:-20}}
+    @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes r{from{transform:scale(1);opacity:.7}to{transform:scale(1.8);opacity:0}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#bg)" stroke="#DCE5F0"/>
+<rect x="800" y="1" width="399" height="258" rx="18" fill="url(#dots)"/>
+<circle cx="1000" cy="140" r="170" fill="url(#glow)"/>
+<rect x="1" y="30" width="6" height="200" rx="3" fill="#E11D48"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <text x="790" y="236" font-size="150" font-weight="800" fill="#E11D48" fill-opacity=".07" text-anchor="end">07</text>
+  <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="3" fill="#E11D48">PROJECT 07</text>
+  <text x="40" y="100" font-size="34" font-weight="800" fill="#0F2A4A" letter-spacing="-.5">Consumer Persona Research</text>
+  <text x="40" y="132" font-size="17" fill="#5B6B82">Flight booking on travel apps, analysed with Claude.</text>
+  <rect x="40" y="156" width="58" height="26" rx="13" fill="#E11D48" fill-opacity=".1"/><text x="69" y="173.5" font-size="12" font-weight="600" fill="#E11D48" text-anchor="middle">Claude</text><rect x="106.4" y="156" width="118" height="26" rx="13" fill="#E11D48" fill-opacity=".1"/><text x="165" y="173.5" font-size="12" font-weight="600" fill="#E11D48" text-anchor="middle">User interview</text><rect x="232.0" y="156" width="132" height="26" rx="13" fill="#E11D48" fill-opacity=".1"/><text x="298" y="173.5" font-size="12" font-weight="600" fill="#E11D48" text-anchor="middle">Evidence tagging</text>
+  <rect x="40" y="198" width="135" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="52" cy="212" r="3.5" fill="#16A34A"/><text x="61" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Real vs inferred</text><rect x="183.2" y="198" width="157" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="195.2" cy="212" r="3.5" fill="#16A34A"/><text x="204.2" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Every prompt logged</text>
+  <path d="M860,70 h200 a14,14 0 0 1 14,14 v56 a14,14 0 0 1 -14,14 h-150 l-22,22 v-22 h-28 a14,14 0 0 1 -14,-14 v-56 a14,14 0 0 1 14,-14 Z" fill="#FFFFFF" stroke="#DCE5F0" stroke-width="1.5"/><text x="876" y="100" font-size="12" font-style="italic" fill="#0F2A4A">"I always check the</text><text x="876" y="118" font-size="12" font-style="italic" fill="#0F2A4A">cancellation policy now."</text><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="6s" begin="-6.0s" repeatCount="indefinite"/><rect x="1090" y="64" width="46" height="24" rx="12" fill="#16A34A" fill-opacity=".12"/><text x="1113" y="80" font-size="11" font-weight="700" fill="#16A34A" text-anchor="middle">REAL</text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="6s" begin="-4.8s" repeatCount="indefinite"/><rect x="1090" y="98" width="76" height="24" rx="12" fill="#2B6CB0" fill-opacity=".12"/><text x="1128" y="114" font-size="11" font-weight="700" fill="#2B6CB0" text-anchor="middle">INFERRED</text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="6s" begin="-3.6s" repeatCount="indefinite"/><rect x="1090" y="132" width="98" height="24" rx="12" fill="#F59E0B" fill-opacity=".12"/><text x="1139" y="148" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="middle">SYNTHESIZED</text></g>
+</g>
+</svg>

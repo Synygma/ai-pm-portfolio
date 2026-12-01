@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="06 Five AI Prototypes: Five business problems, each solved with one well-designed prompt.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5FB"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#16A34A" stop-opacity=".16"/><stop offset="1" stop-color="#16A34A" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+  <style>
+    .dash{stroke-dasharray:4 6;animation:d 1.4s linear infinite}
+    .float{animation:f 4s ease-in-out infinite}
+    .ring{animation:r 2.4s ease-out infinite;transform-origin:1000px 140px}
+    @keyframes d{to{stroke-dashoffset:-20}}
+    @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes r{from{transform:scale(1);opacity:.7}to{transform:scale(1.8);opacity:0}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#bg)" stroke="#DCE5F0"/>
+<rect x="800" y="1" width="399" height="258" rx="18" fill="url(#dots)"/>
+<circle cx="1000" cy="140" r="170" fill="url(#glow)"/>
+<rect x="1" y="30" width="6" height="200" rx="3" fill="#16A34A"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <text x="790" y="236" font-size="150" font-weight="800" fill="#16A34A" fill-opacity=".07" text-anchor="end">06</text>
+  <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="3" fill="#16A34A">PROJECT 06</text>
+  <text x="40" y="100" font-size="34" font-weight="800" fill="#0F2A4A" letter-spacing="-.5">Five AI Prototypes</text>
+  <text x="40" y="132" font-size="17" fill="#5B6B82">Five business problems, each solved with one well-designed prompt.</text>
+  <rect x="40" y="156" width="58" height="26" rx="13" fill="#16A34A" fill-opacity=".1"/><text x="69" y="173.5" font-size="12" font-weight="600" fill="#16A34A" text-anchor="middle">Base44</text><rect x="106.4" y="156" width="58" height="26" rx="13" fill="#16A34A" fill-opacity=".1"/><text x="136" y="173.5" font-size="12" font-weight="600" fill="#16A34A" text-anchor="middle">Claude</text><rect x="172.8" y="156" width="132" height="26" rx="13" fill="#16A34A" fill-opacity=".1"/><text x="239" y="173.5" font-size="12" font-weight="600" fill="#16A34A" text-anchor="middle">Llama 3.1 (Groq)</text>
+  <rect x="40" y="198" width="142" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="52" cy="212" r="3.5" fill="#16A34A"/><text x="61" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Human-in-the-loop</text><rect x="190.4" y="198" width="135" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="202.4" cy="212" r="3.5" fill="#16A34A"/><text x="211.4" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Confidence shown</text>
+  <circle cx="1000" cy="140" r="34" fill="#16A34A"/><text x="1000" y="145" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">PROMPT</text><circle cx="1000" cy="140" r="34" fill="none" stroke="#16A34A" stroke-width="2" class="ring"/><path d="M1000,140 L860,70" stroke="#16A34A" stroke-opacity=".35" stroke-width="1.6" class="dash"/><rect x="823" y="57" width="74" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A"><animate attributeName="stroke-width" values="1;3;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect><text x="860" y="74.5" font-size="12" font-weight="600" fill="#0F2A4A" text-anchor="middle">SunQuote</text><path d="M1000,140 L1140,70" stroke="#16A34A" stroke-opacity=".35" stroke-width="1.6" class="dash"/><rect x="1110" y="57" width="60" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A"><animate attributeName="stroke-width" values="1;3;1" dur="5s" begin="1s" repeatCount="indefinite"/></rect><text x="1140" y="74.5" font-size="12" font-weight="600" fill="#0F2A4A" text-anchor="middle">Triage</text><path d="M1000,140 L850,200" stroke="#16A34A" stroke-opacity=".35" stroke-width="1.6" class="dash"/><rect x="820" y="187" width="60" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A"><animate attributeName="stroke-width" values="1;3;1" dur="5s" begin="2s" repeatCount="indefinite"/></rect><text x="850" y="204.5" font-size="12" font-weight="600" fill="#0F2A4A" text-anchor="middle">GradeX</text><path d="M1000,140 L1150,200" stroke="#16A34A" stroke-opacity=".35" stroke-width="1.6" class="dash"/><rect x="1113" y="187" width="74" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A"><animate attributeName="stroke-width" values="1;3;1" dur="5s" begin="3s" repeatCount="indefinite"/></rect><text x="1150" y="204.5" font-size="12" font-weight="600" fill="#0F2A4A" text-anchor="middle">SparkBox</text><path d="M1000,140 L1000,238" stroke="#16A34A" stroke-opacity=".35" stroke-width="1.6" class="dash"/><rect x="960" y="225" width="81" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A"><animate attributeName="stroke-width" values="1;3;1" dur="5s" begin="4s" repeatCount="indefinite"/></rect><text x="1000" y="242.5" font-size="12" font-weight="600" fill="#0F2A4A" text-anchor="middle">InvoiceIQ</text>
+</g>
+</svg>

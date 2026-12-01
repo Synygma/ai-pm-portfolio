@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="01 ParCare: An AI companion that connects families, without watching them.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5FB"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0EA5A4" stop-opacity=".16"/><stop offset="1" stop-color="#0EA5A4" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+  <style>
+    .dash{stroke-dasharray:4 6;animation:d 1.4s linear infinite}
+    .float{animation:f 4s ease-in-out infinite}
+    .ring{animation:r 2.4s ease-out infinite;transform-origin:1000px 140px}
+    @keyframes d{to{stroke-dashoffset:-20}}
+    @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes r{from{transform:scale(1);opacity:.7}to{transform:scale(1.8);opacity:0}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#bg)" stroke="#DCE5F0"/>
+<rect x="800" y="1" width="399" height="258" rx="18" fill="url(#dots)"/>
+<circle cx="1000" cy="140" r="170" fill="url(#glow)"/>
+<rect x="1" y="30" width="6" height="200" rx="3" fill="#0EA5A4"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <text x="790" y="236" font-size="150" font-weight="800" fill="#0EA5A4" fill-opacity=".07" text-anchor="end">01</text>
+  <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="3" fill="#0EA5A4">PROJECT 01</text>
+  <text x="40" y="100" font-size="34" font-weight="800" fill="#0F2A4A" letter-spacing="-.5">ParCare</text>
+  <text x="40" y="132" font-size="17" fill="#5B6B82">An AI companion that connects families, without watching them.</text>
+  <rect x="40" y="156" width="66" height="26" rx="13" fill="#0EA5A4" fill-opacity=".1"/><text x="73" y="173.5" font-size="12" font-weight="600" fill="#0EA5A4" text-anchor="middle">Next.js</text><rect x="113.80000000000001" y="156" width="73" height="26" rx="13" fill="#0EA5A4" fill-opacity=".1"/><text x="150" y="173.5" font-size="12" font-weight="600" fill="#0EA5A4" text-anchor="middle">Supabase</text><rect x="195.0" y="156" width="58" height="26" rx="13" fill="#0EA5A4" fill-opacity=".1"/><text x="224" y="173.5" font-size="12" font-weight="600" fill="#0EA5A4" text-anchor="middle">Gemini</text><rect x="261.4" y="156" width="95" height="26" rx="13" fill="#0EA5A4" fill-opacity=".1"/><text x="309" y="173.5" font-size="12" font-weight="600" fill="#0EA5A4" text-anchor="middle">Claude Code</text>
+  <rect x="40" y="198" width="85" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="52" cy="212" r="3.5" fill="#16A34A"/><text x="61" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">338 tests</text><rect x="132.8" y="198" width="106" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="144.8" cy="212" r="3.5" fill="#16A34A"/><text x="153.8" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">100% AI eval</text><rect x="247.20000000000002" y="198" width="99" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="259.20000000000005" cy="212" r="3.5" fill="#16A34A"/><text x="268.20000000000005" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">WCAG 2.1 AA</text>
+  <path d="M905,150 C960,90 1010,90 1065,150" fill="none" stroke="#0EA5A4" stroke-width="2" stroke-dasharray="4 6" class="dash"/><rect x="852" y="120" width="56" height="96" rx="10" fill="#FFFFFF" stroke="#0F2A4A" stroke-width="2"/><rect x="860" y="132" width="40" height="8" rx="4" fill="#0EA5A4" fill-opacity=".25"/><rect x="860" y="146" width="28" height="8" rx="4" fill="#0EA5A4" fill-opacity=".45"/><rect x="860" y="160" width="34" height="8" rx="4" fill="#0EA5A4" fill-opacity=".25"/><text x="880" y="236" font-size="11" font-weight="600" fill="#5B6B82" text-anchor="middle">Child app</text><rect x="1062" y="120" width="56" height="96" rx="10" fill="#FFFFFF" stroke="#0F2A4A" stroke-width="2"/><rect x="1070" y="132" width="40" height="8" rx="4" fill="#0EA5A4" fill-opacity=".25"/><rect x="1070" y="146" width="28" height="8" rx="4" fill="#0EA5A4" fill-opacity=".45"/><rect x="1070" y="160" width="34" height="8" rx="4" fill="#0EA5A4" fill-opacity=".25"/><text x="1090" y="236" font-size="11" font-weight="600" fill="#5B6B82" text-anchor="middle">Parent app</text><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="6s" begin="-6.0s" repeatCount="indefinite"/><rect x="955" y="14" width="60" height="24" rx="12" fill="#FFFFFF" stroke="#0EA5A4"/><text x="985" y="30" font-size="11" font-weight="600" fill="#0EA5A4" text-anchor="middle">Woke up</text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="6s" begin="-4.4s" repeatCount="indefinite"/><rect x="942" y="42" width="87" height="24" rx="12" fill="#FFFFFF" stroke="#0EA5A4"/><text x="985" y="58" font-size="11" font-weight="600" fill="#0EA5A4" text-anchor="middle">BP medicine</text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="6s" begin="-2.8s" repeatCount="indefinite"/><rect x="938" y="70" width="93" height="24" rx="12" fill="#FFFFFF" stroke="#0EA5A4"/><text x="985" y="86" font-size="11" font-weight="600" fill="#0EA5A4" text-anchor="middle">Evening walk</text></g><path d="M0,-3 C-6,-10 -14,-2 0,8 C14,-2 6,-10 0,-3 Z" fill="#E11D48"><animateMotion dur="3s" repeatCount="indefinite" path="M905,150 C960,90 1010,90 1065,150"/></path>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="03 WealthWise: An AI investment coach that knows its limits.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5FB"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7C3AED" stop-opacity=".16"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+  <style>
+    .dash{stroke-dasharray:4 6;animation:d 1.4s linear infinite}
+    .float{animation:f 4s ease-in-out infinite}
+    .ring{animation:r 2.4s ease-out infinite;transform-origin:1000px 140px}
+    @keyframes d{to{stroke-dashoffset:-20}}
+    @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes r{from{transform:scale(1);opacity:.7}to{transform:scale(1.8);opacity:0}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#bg)" stroke="#DCE5F0"/>
+<rect x="800" y="1" width="399" height="258" rx="18" fill="url(#dots)"/>
+<circle cx="1000" cy="140" r="170" fill="url(#glow)"/>
+<rect x="1" y="30" width="6" height="200" rx="3" fill="#7C3AED"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <text x="790" y="236" font-size="150" font-weight="800" fill="#7C3AED" fill-opacity=".07" text-anchor="end">03</text>
+  <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="3" fill="#7C3AED">PROJECT 03</text>
+  <text x="40" y="100" font-size="34" font-weight="800" fill="#0F2A4A" letter-spacing="-.5">WealthWise</text>
+  <text x="40" y="132" font-size="17" fill="#5B6B82">An AI investment coach that knows its limits.</text>
+  <rect x="40" y="156" width="58" height="26" rx="13" fill="#7C3AED" fill-opacity=".1"/><text x="69" y="173.5" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">Base44</text><rect x="106.4" y="156" width="110" height="26" rx="13" fill="#7C3AED" fill-opacity=".1"/><text x="162" y="173.5" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">LLM functions</text><rect x="224.60000000000002" y="156" width="140" height="26" rx="13" fill="#7C3AED" fill-opacity=".1"/><text x="294" y="173.5" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">Role-based access</text>
+  <rect x="40" y="198" width="207" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="52" cy="212" r="3.5" fill="#16A34A"/><text x="61" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Disclaimer on every answer</text><rect x="255.20000000000002" y="198" width="164" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="267.20000000000005" cy="212" r="3.5" fill="#16A34A"/><text x="276.20000000000005" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Aggregate-only admin</text>
+  <path d="M850,210 H1160 M850,210 V70" stroke="#CBD5E1" stroke-width="1.5"/><polyline points="850,200 900,185 950,192 1000,160 1050,150 1100,118 1150,96" fill="none" stroke="#7C3AED" stroke-width="3" stroke-linejoin="round" stroke-dasharray="400" stroke-dashoffset="400"><animate attributeName="stroke-dashoffset" values="400;0;0" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></polyline><circle r="6" fill="#7C3AED"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear" path="M850,200 L900,185 L950,192 L1000,160 L1050,150 L1100,118 L1150,96"/></circle><g class="float"><rect x="870" y="62" width="168" height="44" rx="12" fill="#FFFFFF" stroke="#DCE5F0"/><text x="884" y="80" font-size="10" font-weight="700" fill="#7C3AED" letter-spacing="1">AI COACH</text><text x="884" y="96" font-size="11" fill="#0F2A4A">Educational guidance only</text></g>
+</g>
+</svg>

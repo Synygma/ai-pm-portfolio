@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="04 Meri Kahani: Bedtime stories where your child is the hero, in your own language.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5FB"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4338CA" stop-opacity=".16"/><stop offset="1" stop-color="#4338CA" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+  <style>
+    .dash{stroke-dasharray:4 6;animation:d 1.4s linear infinite}
+    .float{animation:f 4s ease-in-out infinite}
+    .ring{animation:r 2.4s ease-out infinite;transform-origin:1000px 140px}
+    @keyframes d{to{stroke-dashoffset:-20}}
+    @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes r{from{transform:scale(1);opacity:.7}to{transform:scale(1.8);opacity:0}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#bg)" stroke="#DCE5F0"/>
+<rect x="800" y="1" width="399" height="258" rx="18" fill="url(#dots)"/>
+<circle cx="1000" cy="140" r="170" fill="url(#glow)"/>
+<rect x="1" y="30" width="6" height="200" rx="3" fill="#4338CA"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <text x="790" y="236" font-size="150" font-weight="800" fill="#4338CA" fill-opacity=".07" text-anchor="end">04</text>
+  <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="3" fill="#4338CA">PROJECT 04</text>
+  <text x="40" y="100" font-size="34" font-weight="800" fill="#0F2A4A" letter-spacing="-.5">Meri Kahani</text>
+  <text x="40" y="132" font-size="17" fill="#5B6B82">Bedtime stories where your child is the hero, in your own language.</text>
+  <rect x="40" y="156" width="66" height="26" rx="13" fill="#4338CA" fill-opacity=".1"/><text x="73" y="173.5" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">Next.js</text><rect x="113.80000000000001" y="156" width="88" height="26" rx="13" fill="#4338CA" fill-opacity=".1"/><text x="158" y="173.5" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">Gemini API</text><rect x="209.8" y="156" width="58" height="26" rx="13" fill="#4338CA" fill-opacity=".1"/><text x="239" y="173.5" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">Vercel</text>
+  <rect x="40" y="198" width="99" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="52" cy="212" r="3.5" fill="#16A34A"/><text x="61" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">3 languages</text><rect x="147.2" y="198" width="92" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="159.2" cy="212" r="3.5" fill="#16A34A"/><text x="168.2" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">No sign-up</text><rect x="247.2" y="198" width="121" height="28" rx="8" fill="#FFFFFF" stroke="#DCE5F0"/><circle cx="259.2" cy="212" r="3.5" fill="#16A34A"/><text x="268.2" y="216.5" font-size="12" font-weight="600" fill="#0F2A4A">Keys on server</text>
+  <path d="M870,64 L872,68 L876,70 L872,72 L870,76 L868,72 L864,70 L868,68 Z" fill="#F59E0B"><animate attributeName="opacity" values=".2;1;.2" dur="2.0s" repeatCount="indefinite"/></path><path d="M930,44 L932,48 L936,50 L932,52 L930,56 L928,52 L924,50 L928,48 Z" fill="#F59E0B"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></path><path d="M1150,54 L1152,58 L1156,60 L1152,62 L1150,66 L1148,62 L1144,60 L1148,58 Z" fill="#F59E0B"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></path><path d="M1110,104 L1112,108 L1116,110 L1112,112 L1110,116 L1108,112 L1104,110 L1108,108 Z" fill="#F59E0B"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></path><path d="M900,114 L902,118 L906,120 L902,122 L900,126 L898,122 L894,120 L898,118 Z" fill="#F59E0B"><animate attributeName="opacity" values=".2;1;.2" dur="3.6s" repeatCount="indefinite"/></path><path d="M1160,154 L1162,158 L1166,160 L1162,162 L1160,166 L1158,162 L1154,160 L1158,158 Z" fill="#F59E0B"><animate attributeName="opacity" values=".2;1;.2" dur="4.0s" repeatCount="indefinite"/></path><path d="M1040,50 a40,40 0 1,0 30,70 a32,32 0 1,1 -30,-70 Z" fill="#FCD34D"/><path d="M930,200 Q980,180 1010,196 Q1040,180 1090,200 V214 Q1040,196 1010,212 Q980,196 930,214 Z" fill="#4338CA" fill-opacity=".85"/><g class="float"><rect x="940" y="140" width="150" height="34" rx="17" fill="#FFFFFF" stroke="#DCE5F0"/><text x="1015" y="162" font-size="12" font-style="italic" fill="#0F2A4A" text-anchor="middle">Once upon a time...</text></g><rect x="920" y="222" width="66" height="26" rx="13" fill="#4338CA" fill-opacity=".1"/><text x="953" y="239.5" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">English</text><rect x="993.8" y="222" width="51" height="26" rx="13" fill="#4338CA" fill-opacity=".1"/><text x="1019" y="239.5" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">Hindi</text><rect x="1052.8" y="222" width="66" height="26" rx="13" fill="#4338CA" fill-opacity=".1"/><text x="1086" y="239.5" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">Marathi</text>
+</g>
+</svg>
