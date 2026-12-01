@@ -2,9 +2,19 @@
   <img src="./assets/header.svg" alt="Pravin AI Portfolio. Salesforce Developer and AI Product Builder: building real products with Generative and Agentic AI. Claude Code, Gemini, MCP, Salesforce CPQ, Revenue Cloud. Salesforce Certified Administrator, Platform Developer I, IIT Madras AI-Powered Product Design and Management, Salesforce Trailblazer" width="100%"/>
 </p>
 
+<br/>
+
+<h3 align="center"><i>"I don't just use AI. I direct it, test it, and ship with it."</i></h3>
+
 <p align="center">
-  <a href="https://www.salesforce.com/trailblazer/pravin22"><b>View my Salesforce Trailblazer profile &rarr;</b></a>
+  Based in <b>Bengaluru, India</b> &nbsp;·&nbsp; Open to <b>Salesforce CPQ</b> and <b>AI product</b> roles
 </p>
+
+<p align="center">
+  <a href="https://www.salesforce.com/trailblazer/pravin22"><img src="https://img.shields.io/badge/View_my_Salesforce_Trailblazer_profile-0F2A4A?style=for-the-badge" alt="View my Salesforce Trailblazer profile"/></a>
+</p>
+
+<br/>
 
 <p align="center">
   <img src="./assets/hero.svg" alt="Hi, I am Pravin: Salesforce Developer, CPQ and Revenue Cloud, AI Product Builder" width="100%"/>
