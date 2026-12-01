@@ -44,123 +44,105 @@ That is how I work. I turn a business problem into a clear spec, let AI agents d
 
 ## 🧠 What I build with AI
 
-> I love building with AI because it turns *"what if…"* into a working product in days.
-> Each project below started as one clear intent. I wrote the spec and guardrails, AI agents and models did the heavy lifting, and tests and evals proved the result.
+*I love building with AI because it turns "what if…" into a working product. Every project below started with one clear idea. I designed the product and its guardrails, AI did the heavy lifting, and tests proved the result.*
 
 ---
 
-### 🤝 ParCare: an AI companion that connects, not monitors
+### 🤝 ParCare
+**An AI companion that connects families, without watching them.**
 
-```text
-intent   › help an adult child stay part of an ageing parent's day, without surveillance
-model    › Gemini reads the parent's described day and turns it into check-ins
-agent    › Claude Code built both apps in small slices, each approved by a human
-verdict  › 273 unit + 65 end-to-end tests · 100% precision & recall on the AI eval · WCAG 2.1 AA
-```
+Families living apart worry about an ageing parent, and cameras and trackers feel like surveillance. ParCare gives the adult child and the parent each their own app. The child stays part of the parent's day, and the parent decides what is shared.
 
-- **Where the AI works:** reads free-text days into check-ins, understands the parent's own replies, and powers 11 companion personas.
-- **Guardrails I designed:** consent first, the parent controls what is shared, and the companion always says it is an AI. It never diagnoses and never calls anyone.
-- **Built with:** Next.js · Supabase · Gemini · Claude Code · PWA
+✨ **AI at work:** Gemini reads a described day and turns it into check-ins. It also understands the parent's own replies, and 11 companion personas always say they are an AI.  
+🛡️ **Guardrails:** consent first, no diagnosis, and the app never calls anyone.  
+🏆 **Proof:** 273 unit and 65 end-to-end tests, 100% precision and recall on the AI evaluation, WCAG 2.1 AA accessible.  
+🧰 **Built with:** Next.js · Supabase · Gemini · Claude Code
 
 📁 [Code](./parcare/app) · 📄 [README](./parcare/README2.0.md) · 📊 [Deck](./parcare/ParCare_Capstone_Deck_v3.pptx) · 🎬 [Demo video](./parcare/ParCare_demo_both_apps.mp4)
 
 ---
 
-### 🩺 Product Rule Doctor: a multi-agent diagnostic for Salesforce CPQ
+### 🩺 Product Rule Doctor
+**A team of AI agents that diagnoses Salesforce CPQ rules.**
 
-```text
-intent   › /rule-doctor <rule>  →  "why is this CPQ rule misbehaving?"
-agent 1  › rule-reader pulls the rule and everything connected to it (read only)
-python   › 12 deterministic checks from a signed-off checklist
-agent 2  › evidence-checker blocks any sentence the data doesn't support
-verdict  › 15/15 test assertions · 3/3 planted errors caught
-```
+When a CPQ product rule misbehaves, an admin has to check many connected records by hand. Type `/rule-doctor` and a rule name to get a plain-English diagnosis: what the rule does, what's broken, and how to fix it.
 
-- **Why it's agentic:** two specialised agents with separate jobs, a human-written answer key, and a hard-stop reviewer.
-- **Design rule:** Python makes the judgements, and the AI only reads data and explains them. Results are grounded, not guessed.
-- **Built with:** Claude Code skills & sub-agents · Salesforce CLI · Python
+✨ **AI at work:** one agent reads the rule and everything connected to it, Python runs 12 checks, and a second agent rejects any sentence the data doesn't prove.  
+🛡️ **Guardrails:** read only, and Python makes the judgements while the AI explains them.  
+🏆 **Proof:** 15/15 test checks passed, and 3 out of 3 planted errors were caught.  
+🧰 **Built with:** Claude Code skills & sub-agents · Salesforce CLI · Python
 
 📁 [Project](./product-rule-doctor)
 
 ---
 
-### 💰 WealthWise: an AI investment coach with responsible-AI limits
+### 💰 WealthWise
+**An AI investment coach that knows its limits.**
 
-```text
-intent   › one place for an investor's goals, risk profile and portfolio
-model    › the AI Coach gives educational, context-aware guidance
-guard    › a disclaimer on every answer · never recommends a product · the Admin sees only aggregates
-```
+An investor's goals, risk profile and portfolio usually sit in different places. WealthWise brings them together, and an AI Coach explains what they mean for that investor.
 
-- **AI product thinking:** the Coach is useful because it knows the investor's context, and safe because its scope is narrow.
-- **Built with:** Base44 · LLM backend functions · role-based access
+✨ **AI at work:** the Coach gives personal, educational guidance from the investor's own data.  
+🛡️ **Guardrails:** a disclaimer on every answer, no product recommendations, and the Admin sees only aggregate data.  
+🧰 **Built with:** Base44 · LLM functions · role-based access
 
 📄 [Process doc](./wealthwise/WealthWise%201%20Pager-process%20documents.docx) · 📄 [Prompts](./wealthwise/prompt%20document-group%206-wealthwise%20app.docx) · 🎬 [Walkthrough](./wealthwise/app%20screens-2min%20video-compressed.mp4)
 
 ---
 
-### 🌙 Meri Kahani: GenAI bedtime stories in a child's mother tongue
+### 🌙 Meri Kahani
+**Bedtime stories where your child is the hero, in your own language.**
 
-```text
-intent   › a warm bedtime story in which my child is the hero, in our own language
-model    › Gemini writes a personalised story or rhyming poem in English, Hindi or Marathi
-output   › read it, listen to it, or share it on WhatsApp · no sign-up · keys stay on the server
-```
+Parents enter a few details and get a warm, personal story or rhyming poem in English, Hindi or Marathi, set in a familiar Indian world.
 
-- **GenAI done right:** a full PRD, a safety and privacy plan, testing docs, and friendly handling when the free AI limit is reached.
-- **Built with:** Next.js · Gemini API · Vercel
+✨ **AI at work:** Gemini writes a new story every night, which parents can read, listen to, or share on WhatsApp.  
+🛡️ **Guardrails:** no sign-up, API keys stay on the server, and a safety and privacy plan is written down.  
+🧰 **Built with:** Next.js · Gemini API · Vercel
 
 📁 [Code](./meri-kahani) · 📄 [Product docs](./meri-kahani/docs)
 
 ---
 
-### 📌 Feedback Wall: a real-time app, spec first and built by AI
+### 📌 Feedback Wall
+**A live feedback board, designed first and then built by AI.**
 
-```text
-spec     › PRD, API contract, data model and security rules written first
-agent    › Claude Code implemented it against the spec, keeping the docs in sync
-verdict  › 42 automated tests · rate limiting · security headers
-```
+Anyone can post a short note, and it appears instantly for everyone watching.
 
-- **Built with:** React 19 · Express 5 · Server-Sent Events · SQLite · Zod
+✨ **AI at work:** I wrote the product spec, API contract and security rules, and Claude Code built the app from them.  
+🏆 **Proof:** 42 automated tests, rate limiting and security headers.  
+🧰 **Built with:** React · Express · live updates (SSE) · SQLite
 
 📁 [Code](./feedback-wall) · 📄 [Docs](./feedback-wall/docs/PRODUCT_AND_TECHNICAL_DOCUMENTATION.md)
 
 ---
 
-### ⚙️ AI workflow prototypes: five products from one structured prompt each
+### ⚙️ Five AI prototypes
+**Five business problems, each solved with one well-designed prompt.**
 
-Each one gives the AI a single job, designs role-based access first, and sends low-confidence results to a human.
+In each one, the AI has one clear job and a person makes the final call when the AI is unsure.
 
-- **SunQuote AI:** sizes and prices solar installations, and passes uncertain cases to a site engineer.
-- **Ticket Triage:** reads a Salesforce support ticket and returns its category, effort, priority, first step and a draft reply.
-- **GradeX:** two AI evaluators and a moderator grade an answer, with a confidence level for each checkpoint.
-- **SparkBox:** turns an employee's raw idea into a structured proposal and moves it through a review workflow.
-- **InvoiceIQ:** matches invoices to purchase orders, catches duplicates, and explains every flag in plain language.
+☀️ **SunQuote AI:** instant solar installation quotes; unsure cases go to an engineer.  
+🎫 **Ticket Triage:** sorts Salesforce support tickets and suggests the first step.  
+📝 **GradeX:** two AI graders and a moderator, with confidence for each answer point.  
+💡 **SparkBox:** turns rough employee ideas into clear proposals.  
+🧾 **InvoiceIQ:** checks invoices against purchase orders and explains every flag.
 
-**Built with:** Base44 · Claude · Groq (Llama 3.1)
+🧰 **Built with:** Base44 · Claude · Llama 3.1 (Groq)
 
 ---
 
 ## 🔍 AI-powered research & strategy
 
-### 🧭 Consumer Persona Research: flight booking on OTA platforms
+### 🧭 Consumer Persona Research
+**Flight booking on travel apps.**
 
-```text
-input    › a real 45-minute user interview
-model    › Claude extracts the insights, tagged REAL vs IMPLIED
-check    › AI-synthesised profiles stress-test the findings, clearly labelled
-```
+A real user interview, analysed with Claude. Each insight is marked as real or inferred, and AI-made profiles are clearly labelled.
 
 📄 [Persona report](./Assignment1_Consumer_Persona.docx)
 
 ### 📈 Market Intelligence: Lovable.dev
+**What's holding back a fast-growing AI app builder?**
 
-```text
-input    › six AI-assisted research phases (Perplexity · SimilarWeb · SEMrush · Claude)
-insight  › about 8M users but about 180K paying: a sub-3% conversion
-output   › every recommendation traces back to that one metric
-```
+Six AI-assisted research steps led to one key finding: about 8M users but only about 180K paying (under 3%). Every recommendation ties back to it.
 
 📄 [Report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) · 📊 [Deck](./Lovable_Market_Intelligence_Presentation.pdf) · 📄 [Prompts](./MiniProject_AI_Prompts_Documentation.pdf)
 
