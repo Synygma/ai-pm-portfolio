@@ -1,43 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship">
-<style>.link{stroke-dasharray:4 5;animation:d 1.4s linear infinite}@keyframes d{to{stroke-dashoffset:-18}}</style>
-<rect width="1200" height="250" rx="16" fill="#F6F9FD"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship, with an iterate-until-green loop">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FAFCFF"/><stop offset="1" stop-color="#EEF3FB"/></linearGradient>
+  <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2B6CB0"/><stop offset=".4" stop-color="#7C3AED"/><stop offset=".7" stop-color="#F59E0B"/><stop offset="1" stop-color="#16A34A"/>
+  </linearGradient>
+  <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#A78BFA"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <filter id="sh" x="-15%" y="-15%" width="130%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E3A8A" flood-opacity=".13"/></filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+  <style>
+    .dash{stroke-dasharray:2 10;animation:d 1.2s linear infinite}
+    .rev{animation:d 1.6s linear infinite reverse}
+    @keyframes d{to{stroke-dashoffset:-24}}
+  </style>
+</defs>
+<rect width="1200" height="400" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="400" rx="18" fill="url(#dots)"/>
+
 <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
-<text x="40" y="46" font-size="14" letter-spacing="3" font-weight="600" fill="#5B6B82">HOW I BUILD WITH AI</text>
-<rect x="40" y="70" width="166" height="150" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
-<rect x="40" y="70" width="166" height="6" rx="3" fill="#2BB3A8"/>
-<circle cx="123" cy="112" r="20" fill="#2BB3A8" fill-opacity=".15"/>
-<text x="123" y="118" font-size="15" font-weight="700" fill="#2BB3A8" text-anchor="middle">01</text>
-<text x="123" y="158" font-size="16.5" font-weight="700" fill="#0F2A4A" text-anchor="middle">Intent</text>
-<text x="123" y="182" font-size="12" fill="#5B6B82" text-anchor="middle">Problem in plain</text>
-<text x="123" y="198" font-size="12" fill="#5B6B82" text-anchor="middle">English + real users</text><path class="link" d="M210 145 H226" stroke="#0F2A4A" stroke-opacity=".35" stroke-width="2.5" fill="none"/><rect x="230" y="70" width="166" height="150" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
-<rect x="230" y="70" width="166" height="6" rx="3" fill="#F0645C"/>
-<circle cx="313" cy="112" r="20" fill="#F0645C" fill-opacity=".15"/>
-<text x="313" y="118" font-size="15" font-weight="700" fill="#F0645C" text-anchor="middle">02</text>
-<text x="313" y="158" font-size="16.5" font-weight="700" fill="#0F2A4A" text-anchor="middle">Spec</text>
-<text x="313" y="182" font-size="12" fill="#5B6B82" text-anchor="middle">Scope, data model,</text>
-<text x="313" y="198" font-size="12" fill="#5B6B82" text-anchor="middle">AI guardrails</text><path class="link" d="M400 145 H416" stroke="#0F2A4A" stroke-opacity=".35" stroke-width="2.5" fill="none"/><rect x="420" y="70" width="166" height="150" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
-<rect x="420" y="70" width="166" height="6" rx="3" fill="#9B7BD4"/>
-<circle cx="503" cy="112" r="20" fill="#9B7BD4" fill-opacity=".15"/>
-<text x="503" y="118" font-size="15" font-weight="700" fill="#9B7BD4" text-anchor="middle">03</text>
-<text x="503" y="158" font-size="16.5" font-weight="700" fill="#0F2A4A" text-anchor="middle">Agents build</text>
-<text x="503" y="182" font-size="12" fill="#5B6B82" text-anchor="middle">Claude Code, skills,</text>
-<text x="503" y="198" font-size="12" fill="#5B6B82" text-anchor="middle">sub-agents, MCP tools</text><path class="link" d="M590 145 H606" stroke="#0F2A4A" stroke-opacity=".35" stroke-width="2.5" fill="none"/><rect x="610" y="70" width="166" height="150" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
-<rect x="610" y="70" width="166" height="6" rx="3" fill="#F4B63F"/>
-<circle cx="693" cy="112" r="20" fill="#F4B63F" fill-opacity=".15"/>
-<text x="693" y="118" font-size="15" font-weight="700" fill="#F4B63F" text-anchor="middle">04</text>
-<text x="693" y="158" font-size="16.5" font-weight="700" fill="#0F2A4A" text-anchor="middle">Tests &amp; evals</text>
-<text x="693" y="182" font-size="12" fill="#5B6B82" text-anchor="middle">Unit, end-to-end,</text>
-<text x="693" y="198" font-size="12" fill="#5B6B82" text-anchor="middle">AI answer keys</text><path class="link" d="M780 145 H796" stroke="#0F2A4A" stroke-opacity=".35" stroke-width="2.5" fill="none"/><rect x="800" y="70" width="166" height="150" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
-<rect x="800" y="70" width="166" height="6" rx="3" fill="#5AA9E6"/>
-<circle cx="883" cy="112" r="20" fill="#5AA9E6" fill-opacity=".15"/>
-<text x="883" y="118" font-size="15" font-weight="700" fill="#5AA9E6" text-anchor="middle">05</text>
-<text x="883" y="158" font-size="16.5" font-weight="700" fill="#0F2A4A" text-anchor="middle">Human approves</text>
-<text x="883" y="182" font-size="12" fill="#5B6B82" text-anchor="middle">Every change reviewed,</text>
-<text x="883" y="198" font-size="12" fill="#5B6B82" text-anchor="middle">every prompt logged</text><path class="link" d="M970 145 H986" stroke="#0F2A4A" stroke-opacity=".35" stroke-width="2.5" fill="none"/><rect x="990" y="70" width="166" height="150" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
-<rect x="990" y="70" width="166" height="6" rx="3" fill="#2BB3A8"/>
-<circle cx="1073" cy="112" r="20" fill="#2BB3A8" fill-opacity=".15"/>
-<text x="1073" y="118" font-size="15" font-weight="700" fill="#2BB3A8" text-anchor="middle">06</text>
-<text x="1073" y="158" font-size="16.5" font-weight="700" fill="#0F2A4A" text-anchor="middle">Ship</text>
-<text x="1073" y="182" font-size="12" fill="#5B6B82" text-anchor="middle">Working, documented,</text>
-<text x="1073" y="198" font-size="12" fill="#5B6B82" text-anchor="middle">honest about limits</text>
-</g></svg>
+  <text x="40" y="48" font-size="13" letter-spacing="4" font-weight="700" fill="#2B6CB0">HOW I BUILD WITH AI</text>
+  <text x="40" y="76" font-size="21" font-weight="700" fill="#0F2A4A">From intent to shipped product: agents do the work, evidence decides.</text>
+
+  <path d="M118,205 C214.5,205 214.5,285 311,285 C407.5,285 407.5,205 504,205 C600.5,205 600.5,285 697,285 C793.5,285 793.5,205 890,205 C986.5,205 986.5,285 1083,285" fill="none" stroke="url(#flow)" stroke-width="5" stroke-opacity=".18" stroke-linecap="round"/>
+  <path d="M118,205 C214.5,205 214.5,285 311,285 C407.5,285 407.5,205 504,205 C600.5,205 600.5,285 697,285 C793.5,285 793.5,205 890,205 C986.5,205 986.5,285 1083,285" fill="none" stroke="url(#flow)" stroke-width="2.5" class="dash" stroke-linecap="round"/>
+
+  <circle r="22" fill="url(#spark)"><animateMotion dur="7.2s" repeatCount="indefinite" path="M118,205 C214.5,205 214.5,285 311,285 C407.5,285 407.5,205 504,205 C600.5,205 600.5,285 697,285 C793.5,285 793.5,205 890,205 C986.5,205 986.5,285 1083,285"/></circle>
+  <circle r="4" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"><animateMotion dur="7.2s" repeatCount="indefinite" path="M118,205 C214.5,205 214.5,285 311,285 C407.5,285 407.5,205 504,205 C600.5,205 600.5,285 697,285 C793.5,285 793.5,205 890,205 C986.5,205 986.5,285 1083,285"/></circle>
+
+  <path d="M697,225 C697,165 504,95 524,145" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="4 6" class="rev" marker-end="url(#arr)"/><rect x="538.5" y="87" width="124" height="24" rx="12" fill="#F3EEFF"/><text x="600.5" y="104" font-size="11.5" font-weight="700" fill="#6D28D9" text-anchor="middle">iterate until green</text>
+
+  
+<g filter="url(#sh)">
+  <rect x="32.0" y="146.0" width="172" height="118" rx="16" fill="#FFFFFF" fill-opacity=".95" stroke="#DCE5F0"/>
+</g>
+<rect x="32.0" y="146.0" width="172" height="118" rx="16" fill="none" stroke="#2B6CB0" stroke-width="2.2" opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.2;1" dur="7.2s" begin="0.00s" repeatCount="indefinite"/>
+</rect>
+<circle cx="62.0" cy="178.0" r="18" fill="#2B6CB0" fill-opacity=".12"/>
+<path d="M55.0,181.0 a10,10 0 1,1 14,0 q-3,3 -3,7 h-8 q0,-4 -3,-7 z" stroke="#2B6CB0" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M58.0,192.0 h8 M59.0,196.0 h6" stroke="#2B6CB0" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188.0" y="174.0" font-size="13" font-weight="800" fill="#2B6CB0" text-anchor="end" opacity=".55">01</text>
+<text x="48.0" y="220.0" font-size="16" font-weight="700" fill="#0F2A4A">Intent</text>
+<text x="48.0" y="239.0" font-size="11.5" fill="#5B6B82">Problem in plain English,</text>
+<text x="48.0" y="254.0" font-size="11.5" fill="#5B6B82">grounded in real users</text>
+<g filter="url(#sh)">
+  <rect x="225.0" y="226.0" width="172" height="118" rx="16" fill="#FFFFFF" fill-opacity=".95" stroke="#DCE5F0"/>
+</g>
+<rect x="225.0" y="226.0" width="172" height="118" rx="16" fill="none" stroke="#0EA5A4" stroke-width="2.2" opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.2;1" dur="7.2s" begin="1.20s" repeatCount="indefinite"/>
+</rect>
+<circle cx="255.0" cy="258.0" r="18" fill="#0EA5A4" fill-opacity=".12"/>
+<path d="M246.0,245.0 h12 l6,6 v18 h-18 z" stroke="#0EA5A4" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.0,256.0 h10 M250.0,261.0 h10 M250.0,266.0 h6" stroke="#0EA5A4" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="381.0" y="254.0" font-size="13" font-weight="800" fill="#0EA5A4" text-anchor="end" opacity=".55">02</text>
+<text x="241.0" y="300.0" font-size="16" font-weight="700" fill="#0F2A4A">Spec</text>
+<text x="241.0" y="319.0" font-size="11.5" fill="#5B6B82">Scope, data model and</text>
+<text x="241.0" y="334.0" font-size="11.5" fill="#5B6B82">AI guardrails, written first</text>
+<g filter="url(#sh)">
+  <rect x="418.0" y="146.0" width="172" height="118" rx="16" fill="#FFFFFF" fill-opacity=".95" stroke="#DCE5F0"/>
+</g>
+<rect x="418.0" y="146.0" width="172" height="118" rx="16" fill="none" stroke="#7C3AED" stroke-width="2.2" opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.2;1" dur="7.2s" begin="2.40s" repeatCount="indefinite"/>
+</rect>
+<circle cx="448.0" cy="178.0" r="18" fill="#7C3AED" fill-opacity=".12"/>
+<rect x="437.0" y="170.0" width="22" height="17" rx="5" stroke="#7C3AED" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M448.0,170.0 v-6" stroke="#7C3AED" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="448.0" cy="163.0" r="2" fill="#7C3AED"/><circle cx="443.0" cy="178.0" r="2" fill="#7C3AED"/><circle cx="453.0" cy="178.0" r="2" fill="#7C3AED"/>
+<text x="574.0" y="174.0" font-size="13" font-weight="800" fill="#7C3AED" text-anchor="end" opacity=".55">03</text>
+<text x="434.0" y="220.0" font-size="16" font-weight="700" fill="#0F2A4A">Agents build</text>
+<text x="434.0" y="239.0" font-size="11.5" fill="#5B6B82">Claude Code skills and</text>
+<text x="434.0" y="254.0" font-size="11.5" fill="#5B6B82">sub-agents, MCP tools</text>
+<g filter="url(#sh)">
+  <rect x="611.0" y="226.0" width="172" height="118" rx="16" fill="#FFFFFF" fill-opacity=".95" stroke="#DCE5F0"/>
+</g>
+<rect x="611.0" y="226.0" width="172" height="118" rx="16" fill="none" stroke="#F59E0B" stroke-width="2.2" opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.2;1" dur="7.2s" begin="3.60s" repeatCount="indefinite"/>
+</rect>
+<circle cx="641.0" cy="258.0" r="18" fill="#F59E0B" fill-opacity=".12"/>
+<path d="M629.0,263.0 a12,12 0 1,1 24,0" stroke="#F59E0B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M641.0,263.0 l6,-8" stroke="#F59E0B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M635.0,270.0 l4,4 l8,-8" stroke="#F59E0B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="767.0" y="254.0" font-size="13" font-weight="800" fill="#F59E0B" text-anchor="end" opacity=".55">04</text>
+<text x="627.0" y="300.0" font-size="16" font-weight="700" fill="#0F2A4A">Tests &amp; evals</text>
+<text x="627.0" y="319.0" font-size="11.5" fill="#5B6B82">Unit, end-to-end and</text>
+<text x="627.0" y="334.0" font-size="11.5" fill="#5B6B82">AI answer keys</text>
+<g filter="url(#sh)">
+  <rect x="804.0" y="146.0" width="172" height="118" rx="16" fill="#FFFFFF" fill-opacity=".95" stroke="#DCE5F0"/>
+</g>
+<rect x="804.0" y="146.0" width="172" height="118" rx="16" fill="none" stroke="#E11D48" stroke-width="2.2" opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.2;1" dur="7.2s" begin="4.80s" repeatCount="indefinite"/>
+</rect>
+<circle cx="834.0" cy="178.0" r="18" fill="#E11D48" fill-opacity=".12"/>
+<circle cx="831.0" cy="171.0" r="6" stroke="#E11D48" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M820.0,190.0 a11,9 0 0,1 22,0" stroke="#E11D48" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M840.0,179.0 l3,3 l6,-7" stroke="#E11D48" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="960.0" y="174.0" font-size="13" font-weight="800" fill="#E11D48" text-anchor="end" opacity=".55">05</text>
+<text x="820.0" y="220.0" font-size="16" font-weight="700" fill="#0F2A4A">Human approves</text>
+<text x="820.0" y="239.0" font-size="11.5" fill="#5B6B82">Every change reviewed,</text>
+<text x="820.0" y="254.0" font-size="11.5" fill="#5B6B82">every prompt logged</text>
+<g filter="url(#sh)">
+  <rect x="997.0" y="226.0" width="172" height="118" rx="16" fill="#FFFFFF" fill-opacity=".95" stroke="#DCE5F0"/>
+</g>
+<rect x="997.0" y="226.0" width="172" height="118" rx="16" fill="none" stroke="#16A34A" stroke-width="2.2" opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.2;1" dur="7.2s" begin="6.00s" repeatCount="indefinite"/>
+</rect>
+<circle cx="1027.0" cy="258.0" r="18" fill="#16A34A" fill-opacity=".12"/>
+<path d="M1019.0,265.0 q0,-16 14,-20 q-4,14 -20,14 z" stroke="#16A34A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M1019.0,265.0 l-5,5 M1024.0,269.0 l-2,4 M1015.0,260.0 l-4,2" stroke="#16A34A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1028.0" cy="254.0" r="2.2" fill="#16A34A"/>
+<text x="1153.0" y="254.0" font-size="13" font-weight="800" fill="#16A34A" text-anchor="end" opacity=".55">06</text>
+<text x="1013.0" y="300.0" font-size="16" font-weight="700" fill="#0F2A4A">Ship</text>
+<text x="1013.0" y="319.0" font-size="11.5" fill="#5B6B82">Working, documented,</text>
+<text x="1013.0" y="334.0" font-size="11.5" fill="#5B6B82">honest about limits</text>
+
+</g>
+</svg>
