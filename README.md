@@ -42,6 +42,19 @@
   <img src="./assets/shift-v2.svg" alt="The shift. Old way to AI way: weeks to build an app becomes spec first with agents building in approved slices; digging through config by hand becomes agents reading the system and explaining with evidence; untraceable research becomes tagged findings and logged prompts; 'the AI said so' becomes evals, answer keys and a reviewer agent; AI as a black box becomes one job per AI with a human making the call" width="100%"/>
 </p>
 
+## How I build with AI
+
+I treat AI as a team I direct, not a tool I chat with. Every product follows the same six-step loop, so the work is fast **and** verifiable.
+
+1. **Intent:** I start from a real problem in plain English, grounded in what users actually said, before any code or prompt is written.
+2. **Spec:** I write the scope, data model and AI guardrails down first. This document becomes the contract the agents must follow.
+3. **Agents build:** Claude Code, with skills, sub-agents and MCP tools, builds the product in small, focused slices. Each slice has one clear goal.
+4. **Tests & evals:** every slice is checked by unit tests, end-to-end tests and AI evaluations with answer keys. If something fails, the agents fix it and run the checks again until everything passes.
+5. **Human approves:** I review each change before it moves forward, and every prompt and decision is logged so the work can be traced.
+6. **Ship:** the result is working, documented software that states its known limits honestly.
+
+> **Why this matters:** AI makes building faster, but speed without proof creates risk. This loop keeps the speed and adds evidence, so the people using the product can trust it.
+
 <p align="center">
   <img src="./assets/workflow-v2.svg" alt="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship, with an iterate-until-green loop" width="100%"/>
 </p>
