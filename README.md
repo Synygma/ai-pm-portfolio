@@ -71,100 +71,102 @@
 
 <p align="center"><i>I love building with AI because it turns "what if…" into a working product.<br/>Every project below started with one clear idea. I designed the product and its guardrails, AI did the heavy lifting, and tests proved the result.</i></p>
 
-<p align="center"><sub>Click <b>Explore</b> under any project to open the full story.</sub></p>
-
 <a id="parcare"></a>
 <p align="center"><img src="./assets/cards/card-parcare.svg" alt="Project 01 ParCare: an AI companion that connects families, without watching them" width="100%"/></p>
 
-<details>
-<summary><b>Explore ParCare</b> &nbsp;·&nbsp; the problem, the AI, the guardrails, the proof</summary>
+**ParCare** is a consent-first, two-app product that helps an adult child stay part of an ageing parent's day, without cameras, trackers or surveillance. It was my capstone for the AI Product Management program at IIT Madras.
+
+- **The problem:** many Indian families live in different cities. Phone calls miss things, family chat groups get noisy, and trackers take away the parent's dignity.
+- **The solution:** one app for the child and one for the parent. The parent chooses each daily check-in, its time, and whether the child sees the answer. Every evening the child gets a digest of the day in the parent's own words. If check-ins go unanswered, the child gets a clear alert; the app never calls anyone.
+- **How AI is used:** Google Gemini turns a free-text description of the parent's day into a structured list of check-ins and reads the parent's replies. Eleven AI companion personas talk with the parent and always say they are an AI, not a person.
+- **Responsible AI:** the parent's consent comes first, the AI never diagnoses, only fictional data is sent to the AI, and a deterministic fallback is used when no AI key is set.
+- **Results:** 273 unit tests and 65 end-to-end tests, 100% precision and recall on a 36-item AI evaluation, and a WCAG 2.1 AA accessibility scan.
+- **Tech stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Supabase (PostgreSQL with row-level security) · Google Gemini · Web Push · Vercel · GitHub Actions · Vitest · Playwright. Built with Claude Code from a written spec.
+- **In the image:** the two phones are the child and parent apps. The moving heart is the daily connection between them, and the bubbles above are check-ins being completed.
+
+**Links:** [Code](./parcare/app) · [README](./parcare/README2.0.md) · [Capstone deck](./parcare/ParCare_Capstone_Deck_v3.pptx)
+
 <br/>
-
-Families living apart worry about an ageing parent, and cameras and trackers feel like surveillance. ParCare gives the adult child and the parent each their own app. The child stays part of the parent's day, and the parent decides what is shared.
-
-- **The AI:** Gemini reads a described day and turns it into check-ins. It also understands the parent's own replies, and 11 companion personas always say they are an AI.
-- **The guardrails:** consent first, no diagnosis, and the app never calls anyone.
-- **The proof:** 273 unit and 65 end-to-end tests, 100% precision and recall on the AI evaluation, WCAG 2.1 AA accessible.
-
-**Open:** [Code](./parcare/app) · [README](./parcare/README2.0.md) · [Deck](./parcare/ParCare_Capstone_Deck_v3.pptx)
-</details>
 
 <a id="rule-doctor"></a>
 <p align="center"><img src="./assets/cards/card-rule-doctor.svg" alt="Project 02 Product Rule Doctor: a team of AI agents that diagnoses Salesforce CPQ rules" width="100%"/></p>
 
-<details>
-<summary><b>Explore Product Rule Doctor</b> &nbsp;·&nbsp; how the agents work together</summary>
+**Product Rule Doctor** is a read-only, multi-agent diagnostic for Salesforce CPQ. It explains why a product rule is misbehaving, in plain English, with evidence.
+
+- **The problem:** when a CPQ product rule misbehaves, an admin has to open the rule, its conditions, actions, configuration rules, options and features one by one. Many errors actually come from settings outside the rule.
+- **The solution:** type `/rule-doctor` and a rule name. You get a report that says what the rule does, what is fine, what is broken, the most likely cause and a suggested fix.
+- **How AI is used:** a **reader agent** collects the rule and every connected record from Salesforce. A **Python script** runs 12 checks from a signed-off checklist. A **checker agent** reviews the report and blocks any sentence the data does not support.
+- **Responsible AI:** strictly read only, so it never changes Salesforce data. Python makes every judgement and the AI only explains it. API names are verified, never guessed.
+- **Results:** 15 of 15 test assertions passed, and the checker caught 3 out of 3 deliberately planted errors.
+- **Tech stack:** Claude Code (skills and sub-agents) · Salesforce CLI · Python · Salesforce CPQ data model.
+- **In the image:** the Reader agent on the left and the Checker agent on the right, with the 12 checks in the middle turning green one by one.
+
+**Links:** [Project folder](./product-rule-doctor)
+
 <br/>
-
-When a CPQ product rule misbehaves, an admin has to check many connected records by hand. Type `/rule-doctor` and a rule name to get a plain-English diagnosis: what the rule does, what's broken, and how to fix it.
-
-- **The AI:** one agent reads the rule and everything connected to it, Python runs 12 checks, and a second agent rejects any sentence the data doesn't prove.
-- **The guardrails:** read only. Python makes the judgements, and the AI explains them.
-- **The proof:** 15 of 15 test checks passed, and 3 out of 3 planted errors were caught.
-
-**Open:** [Project](./product-rule-doctor)
-</details>
 
 <a id="wealthwise"></a>
 <p align="center"><img src="./assets/cards/card-wealthwise.svg" alt="Project 03 WealthWise: an AI investment coach that knows its limits" width="100%"/></p>
 
-<details>
-<summary><b>Explore WealthWise</b> &nbsp;·&nbsp; responsible AI in personal finance</summary>
+**WealthWise** is an AI-powered personal investment assistant for Indian retail investors. It brings their goals, risk profile and portfolio together in one place.
+
+- **The problem:** investors track holdings across many apps, rarely do the goal maths, and find advice either too generic or too expensive.
+- **The solution:** a 4-step onboarding (profile, risk and investment, goals, existing investments) unlocks a dashboard that links holdings to goals.
+- **How AI is used:** an AI Coach gives personal, educational guidance based on the investor's own risk profile, goals and portfolio.
+- **Responsible AI:** every answer carries a disclaimer, the Coach never recommends specific products or securities, and the Admin role sees only aggregate statistics, never an individual investor's data.
+- **Tech stack:** Base44 (no-code app platform) · LLM backend functions · role-based access control.
+- **In the image:** a portfolio line growing over time, with the AI Coach card as an "educational guidance only" helper.
+
+**Links:** [Process document](./wealthwise/WealthWise%201%20Pager-process%20documents.docx) · [Prompt document](./wealthwise/prompt%20document-group%206-wealthwise%20app.docx)
+
 <br/>
-
-An investor's goals, risk profile and portfolio usually sit in different places. WealthWise brings them together, and an AI Coach explains what they mean for that investor.
-
-- **The AI:** the Coach gives personal, educational guidance from the investor's own data.
-- **The guardrails:** a disclaimer on every answer, no product recommendations, and the Admin sees only aggregate data.
-
-**Open:** [Process doc](./wealthwise/WealthWise%201%20Pager-process%20documents.docx) · [Prompts](./wealthwise/prompt%20document-group%206-wealthwise%20app.docx)
-</details>
 
 <a id="meri-kahani"></a>
 <p align="center"><img src="./assets/cards/card-meri-kahani.svg" alt="Project 04 Meri Kahani: bedtime stories where your child is the hero, in your own language" width="100%"/></p>
 
-<details>
-<summary><b>Explore Meri Kahani</b> &nbsp;·&nbsp; GenAI stories in Indian languages</summary>
+**Meri Kahani** ("My Story") is a mobile-first website that creates a personalised bedtime story with the child as the hero, in English, Hindi or Marathi.
+
+- **The problem:** Indian parents want short, warm stories in their child's mother tongue, set in a familiar world. Most available stories are generic, foreign, and in English.
+- **The solution:** parents enter a few details, such as the child's name, age, favourite things and a value to teach. They get a new story or rhyming poem to read, listen to, or share on WhatsApp.
+- **How AI is used:** Google Gemini writes each story in the chosen language and style.
+- **Responsible AI:** no sign-up, API keys stay on the server, there is a written safety and privacy plan, and friendly messages appear when the free AI limit is reached.
+- **Tech stack:** Next.js · Google Gemini API · Vercel. Includes a full product document set: PRD, user flow, technical design, testing and roadmap.
+- **In the image:** a night sky with a moon and twinkling stars, an open storybook, and the three supported languages.
+
+**Links:** [Code](./meri-kahani) · [Product documents](./meri-kahani/docs)
+
 <br/>
-
-Parents enter a few details and get a warm, personal story or rhyming poem in English, Hindi or Marathi, set in a familiar Indian world.
-
-- **The AI:** Gemini writes a new story every night, which parents can read, listen to, or share on WhatsApp.
-- **The guardrails:** no sign-up, API keys stay on the server, and there is a written safety and privacy plan.
-
-**Open:** [Code](./meri-kahani) · [Product docs](./meri-kahani/docs)
-</details>
 
 <a id="feedback-wall"></a>
 <p align="center"><img src="./assets/cards/card-feedback-wall.svg" alt="Project 05 Feedback Wall: a live feedback board, designed first and then built by AI" width="100%"/></p>
 
-<details>
-<summary><b>Explore Feedback Wall</b> &nbsp;·&nbsp; spec-first, built by AI</summary>
+**Feedback Wall** is a public, real-time board where anyone can post a short note with an optional 1–5 rating, and everyone sees it appear instantly. No sign-up is needed.
+
+- **The problem it demonstrates:** how to turn a written product spec into secure, tested, working software using AI.
+- **How AI is used:** I wrote the product scope, API contract, data model, security rules and coding conventions first. Claude Code then built the app against that spec and kept the docs in sync as features changed.
+- **Engineering quality:** live updates with automatic reconnect, server-side validation, plain-text rendering to prevent injection, rate limiting (5 posts per minute per IP) and security headers.
+- **Results:** 42 automated tests across the server and the client.
+- **Tech stack:** TypeScript · React 19 · Vite · Tailwind CSS · Express 5 · Server-Sent Events · SQLite (Drizzle ORM) · Zod · Vitest.
+- **In the image:** sticky notes appearing on the wall one after another, with the LIVE indicator showing real-time updates.
+
+**Links:** [Code](./feedback-wall) · [Product and technical documentation](./feedback-wall/docs/PRODUCT_AND_TECHNICAL_DOCUMENTATION.md)
+
 <br/>
-
-Anyone can post a short note, and it appears instantly for everyone watching.
-
-- **The AI:** I wrote the product spec, API contract and security rules, and Claude Code built the app from them.
-- **The proof:** 42 automated tests, rate limiting and security headers.
-
-**Open:** [Code](./feedback-wall) · [Docs](./feedback-wall/docs/PRODUCT_AND_TECHNICAL_DOCUMENTATION.md)
-</details>
 
 <a id="prototypes"></a>
 <p align="center"><img src="./assets/cards/card-prototypes.svg" alt="Project 06 Five AI prototypes: five business problems, each solved with one well-designed prompt" width="100%"/></p>
 
-<details>
-<summary><b>Explore the five prototypes</b> &nbsp;·&nbsp; one prompt, one clear AI job each</summary>
+**Five AI prototypes**, each built from a single, well-structured prompt on a no-code platform. In every one, the AI has one clear job, roles and access are designed first, and a person makes the final call when the AI is unsure.
+
+- **SunQuote AI:** estimates solar system size, cost and feasibility from a customer's details. Low-confidence cases go to a site engineer.
+- **Ticket Triage Assistant:** reads a Salesforce support ticket and returns its category, effort, priority, first troubleshooting step and a draft reply, based on patterns from past tickets.
+- **GradeX:** two independent AI graders score an answer against a rubric, and a moderator marks each point as high or low confidence for human review.
+- **SparkBox:** turns an employee's rough idea into a structured proposal and moves it through a review workflow, with each department's data kept separate.
+- **InvoiceIQ:** matches invoices to purchase orders, catches duplicates, and explains every flag in plain language for the finance manager.
+- **Tech stack:** Base44 · Claude · Llama 3.1 on Groq.
+- **In the image:** one central prompt powering all five products, with each one lighting up in turn.
+
 <br/>
-
-In each one, the AI has one clear job and a person makes the final call when the AI is unsure.
-
-- **SunQuote AI:** instant solar installation quotes; unsure cases go to an engineer.
-- **Ticket Triage:** sorts Salesforce support tickets and suggests the first step.
-- **GradeX:** two AI graders and a moderator, with confidence for each answer point.
-- **SparkBox:** turns rough employee ideas into clear proposals.
-- **InvoiceIQ:** checks invoices against purchase orders and explains every flag.
-</details>
 
 ---
 
@@ -173,26 +175,29 @@ In each one, the AI has one clear job and a person makes the final call when the
 <a id="persona"></a>
 <p align="center"><img src="./assets/cards/card-persona.svg" alt="Project 07 Consumer Persona Research: flight booking on travel apps, analysed with Claude" width="100%"/></p>
 
-<details>
-<summary><b>Explore the persona research</b> &nbsp;·&nbsp; real vs AI-generated evidence</summary>
+**Consumer Persona Research** studies how people book flights on online travel apps, using a real user interview as the primary evidence.
+
+- **Method:** a 45-minute structured interview, with insights extracted by Claude and each one tagged as **real** (said by the user) or **inferred**. Two AI-generated traveller profiles were added to stress-test the findings and clearly labelled as synthetic.
+- **Outcome:** one evidence-based persona, with every prompt documented.
+- **Skill shown:** keeping real user evidence separate from AI-generated content, which matters for any PM using AI in research.
+- **Tools:** Claude.
+- **In the image:** a real quote from the interview, with the evidence tags (real, inferred, synthesized) used throughout the report.
+
+**Links:** [Persona report](./Assignment1_Consumer_Persona.docx)
+
 <br/>
-
-A real user interview, analysed with Claude. Each insight is marked as real or inferred, and AI-made profiles are clearly labelled.
-
-**Open:** [Persona report](./Assignment1_Consumer_Persona.docx)
-</details>
 
 <a id="market"></a>
 <p align="center"><img src="./assets/cards/card-market.svg" alt="Project 08 Market Intelligence Lovable.dev: what is holding back a fast-growing AI app builder" width="100%"/></p>
 
-<details>
-<summary><b>Explore the market report</b> &nbsp;·&nbsp; one metric behind every recommendation</summary>
-<br/>
+**Market Intelligence: Lovable.dev** is a market and competitive analysis of one of the fastest-growing AI app builders.
 
-Six AI-assisted research steps led to one key finding: about 8M users but only about 180K paying (under 3%). Every recommendation ties back to it.
+- **Method:** six AI-assisted research phases: company background, product analysis, digital and traffic strategy, ecosystem, a five-competitor comparison, and prioritised recommendations.
+- **Key insight:** about 8 million users but only about 180,000 paying subscribers, a free-to-paid conversion below 3%. Every recommendation traces back to this one metric.
+- **Tools:** Perplexity · SimilarWeb · SEMrush · Claude · Gamma.
+- **In the image:** a conversion funnel. Many dots enter at the top (about 8M users), and only a few reach paid (about 180K).
 
-**Open:** [Report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) · [Deck](./Lovable_Market_Intelligence_Presentation.pdf) · [Prompts](./MiniProject_AI_Prompts_Documentation.pdf)
-</details>
+**Links:** [Full report](./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf) · [Presentation](./Lovable_Market_Intelligence_Presentation.pdf) · [AI prompt documentation](./MiniProject_AI_Prompts_Documentation.pdf)
 
 ---
 
