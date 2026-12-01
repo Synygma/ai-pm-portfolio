@@ -1,76 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Hi, I am Pravin. AI-native builder working with AI agents">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="Hi, I am Pravin. Salesforce Developer, Salesforce CPQ Developer and AI product builder">
 <defs>
-  <filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F2A4A" flood-opacity=".12"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F7FAFE"/><stop offset="1" stop-color="#E9F0FA"/>
+  </linearGradient>
+  <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E1B33"/><stop offset="1" stop-color="#18284A"/>
+  </linearGradient>
+  <linearGradient id="blazer" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22385C"/><stop offset="1" stop-color="#172A47"/>
+  </linearGradient>
+  <filter id="sh" x="-10%" y="-10%" width="125%" height="135%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F2A4A" flood-opacity=".22"/></filter>
   <style>
-    .float{animation:fl 4s ease-in-out infinite}
-    .blink{animation:bl 1.2s steps(1) infinite}
-    .dash{stroke-dasharray:4 7;animation:dd 1.5s linear infinite}
-    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-    @keyframes bl{50%{opacity:0}}
-    @keyframes dd{to{stroke-dashoffset:-22}}
+    .flow{stroke-dasharray:5 8;animation:d 1.6s linear infinite}
+    .pulse{animation:p 2.4s ease-in-out infinite}
+    .p2{animation-delay:.6s}.p3{animation-delay:1.2s}.p4{animation-delay:1.8s}
+    .bar{animation:g 3s ease-in-out infinite alternate}
+    @keyframes d{to{stroke-dashoffset:-26}}
+    @keyframes p{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes g{from{opacity:.55}to{opacity:1}}
   </style>
 </defs>
-<rect width="1200" height="470" rx="16" fill="#EEF5FC"/>
-<path d="M640 70 C760 10 960 30 1080 90 C1180 140 1170 300 1110 380 C1040 460 820 470 700 420 C590 375 560 150 640 70 Z" fill="#DCEAF8"/>
+<rect width="1200" height="500" rx="18" fill="url(#bg)"/>
+<circle cx="930" cy="250" r="230" fill="#DCE7F5" opacity=".6"/>
 
+<!-- text -->
 <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
-  <text x="70" y="150" font-size="54" font-weight="700" fill="#0F2A4A">Hi, I&#8217;m Pravin</text>
-  <text x="72" y="196" font-size="24" font-style="italic" fill="#0F2A4A">( AI-native builder )</text>
-  <text x="72" y="248" font-size="19" fill="#5B6B82">Salesforce CPQ developer who builds real products</text>
-  <text x="72" y="280" font-size="19" fill="#5B6B82">with Generative and Agentic AI: clear specs,</text>
-  <text x="72" y="312" font-size="19" fill="#5B6B82">AI agents that do the work, and tests that prove it.</text>
-  <rect x="72" y="346" width="150" height="40" rx="8" fill="#0F2A4A"/>
-  <text x="147" y="372" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">AGENTIC AI</text>
-  <rect x="236" y="346" width="170" height="40" rx="8" fill="#FFFFFF" stroke="#0F2A4A" stroke-width="1.5"/>
-  <text x="321" y="372" font-size="14" font-weight="600" fill="#0F2A4A" text-anchor="middle" letter-spacing="1">SALESFORCE CPQ</text>
+  <text x="64" y="118" font-size="15" letter-spacing="4" font-weight="600" fill="#2B6CB0">AI-NATIVE BUILDER</text>
+  <text x="62" y="178" font-size="56" font-weight="700" fill="#0F2A4A">Hi, I&#8217;m Pravin</text>
+  <text x="64" y="222" font-size="21" font-weight="600" fill="#0F2A4A">Salesforce Developer  ·  Salesforce CPQ Developer</text>
+  <text x="64" y="252" font-size="21" font-weight="600" fill="#2B6CB0">AI Product Builder</text>
+  <text x="64" y="300" font-size="17.5" fill="#5B6B82">4.8+ years on Salesforce. Today I design products and let</text>
+  <text x="64" y="328" font-size="17.5" fill="#5B6B82">AI agents build them, with clear specs, guardrails, and</text>
+  <text x="64" y="356" font-size="17.5" fill="#5B6B82">tests and evals that prove every result.</text>
+
+  <g font-size="13" font-weight="600" letter-spacing=".6">
+    <rect x="64" y="390" width="168" height="38" rx="19" fill="#0F2A4A"/>
+    <text x="148" y="414" fill="#FFFFFF" text-anchor="middle">Multi-Agent Systems</text>
+    <rect x="242" y="390" width="150" height="38" rx="19" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="317" y="414" fill="#0F2A4A" text-anchor="middle">Quote-to-Cash</text>
+    <rect x="402" y="390" width="160" height="38" rx="19" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="482" y="414" fill="#0F2A4A" text-anchor="middle">AI Product Strategy</text>
+  </g>
 </g>
 
-<rect x="640" y="352" width="470" height="14" rx="4" fill="#C9D4E2"/>
-<rect x="660" y="366" width="90" height="84" fill="#D9E1EB"/>
-<rect x="1000" y="366" width="90" height="84" fill="#D9E1EB"/>
-<g fill="#0F2A4A"><rect x="685" y="384" width="40" height="5" rx="2"/><rect x="685" y="408" width="40" height="5" rx="2"/><rect x="685" y="432" width="40" height="5" rx="2"/>
-<rect x="1025" y="384" width="40" height="5" rx="2"/><rect x="1025" y="408" width="40" height="5" rx="2"/><rect x="1025" y="432" width="40" height="5" rx="2"/></g>
-
-<path d="M820 352 L960 352 L975 344 L805 344 Z" fill="#9AA9BC"/>
-<rect x="828" y="262" width="128" height="84" rx="6" fill="#0F2A4A"/>
-<rect x="842" y="278" width="40" height="5" rx="2.5" fill="#2BB3A8"/><rect x="888" y="278" width="52" height="5" rx="2.5" fill="#5AA9E6"/>
-<rect x="842" y="292" width="64" height="5" rx="2.5" fill="#9B7BD4"/><rect x="912" y="292" width="20" height="5" rx="2.5" fill="#F4B63F"/>
-<rect x="852" y="306" width="46" height="5" rx="2.5" fill="#F0645C"/><rect x="904" y="306" width="30" height="5" rx="2.5" fill="#2BB3A8"/>
-<rect x="842" y="320" width="10" height="10" fill="#FFFFFF" class="blink"/>
-
-<rect x="700" y="300" width="70" height="10" rx="5" fill="#5B6B82"/>
-<rect x="731" y="310" width="8" height="70" fill="#5B6B82"/>
-<rect x="705" y="378" width="60" height="7" rx="3.5" fill="#5B6B82"/>
-<path d="M720 300 L790 300 L800 352 L786 352 L776 312 L728 312 Z" fill="#0F2A4A"/>
-<path d="M786 340 L800 352 L800 388 L788 388 Z" fill="#0F2A4A"/>
-<path d="M782 384 L812 384 Q816 392 808 394 L782 394 Z" fill="#1F2937"/>
-<path d="M716 214 Q722 196 746 196 Q772 196 778 216 L784 304 L716 304 Z" fill="#2BB3A8"/>
-<path d="M770 228 Q806 252 838 300 L828 308 Q796 272 764 252 Z" fill="#2BB3A8"/>
-<circle cx="836" cy="306" r="7" fill="#F2C4A8"/>
-<rect x="738" y="176" width="16" height="22" fill="#F2C4A8"/>
-<circle cx="748" cy="160" r="24" fill="#F2C4A8"/>
-<path d="M722 158 Q722 128 752 130 Q778 132 774 160 Q766 146 748 148 Q732 150 728 166 Z" fill="#1F2937"/>
-
-<path d="M1060 352 L1076 352 L1072 322 L1064 322 Z" fill="#F0645C"/>
-<path d="M1068 322 Q1052 296 1060 280 Q1070 300 1068 322 Z" fill="#2BB3A8"/>
-<path d="M1068 322 Q1086 300 1084 284 Q1072 298 1068 322 Z" fill="#2BB3A8"/>
-
-<path class="dash" d="M940 262 Q960 220 980 214" fill="none" stroke="#9B7BD4" stroke-width="2.5"/>
-
-<g class="float">
-<rect x="870" y="70" width="270" height="148" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
-<circle cx="890" cy="90" r="5" fill="#F0645C"/><circle cx="906" cy="90" r="5" fill="#F4B63F"/><circle cx="922" cy="90" r="5" fill="#2BB3A8"/>
-<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5">
-  <rect x="972" y="106" width="154" height="28" rx="14" fill="#0F2A4A"/>
-  <text x="1049" y="125" fill="#FFFFFF" text-anchor="middle">Build the check-in flow</text>
-  <rect x="884" y="142" width="196" height="28" rx="14" fill="#EEF2F7"/>
-  <text x="982" y="161" fill="#0F2A4A" text-anchor="middle">Spec read · built · tests passing</text>
-  <rect x="884" y="178" width="126" height="26" rx="13" fill="#E3F6F3"/>
-  <text x="947" y="196" fill="#16867D" text-anchor="middle" font-weight="600">Human approved</text>
+<!-- command-center screen -->
+<g filter="url(#sh)">
+  <rect x="700" y="58" width="450" height="300" rx="16" fill="url(#scr)"/>
 </g>
-<rect x="1100" y="40" width="48" height="40" rx="10" fill="#9B7BD4"/>
-<line x1="1124" y1="40" x2="1124" y2="28" stroke="#9B7BD4" stroke-width="3"/><circle cx="1124" cy="25" r="5" fill="#F4B63F"/>
-<circle cx="1113" cy="58" r="5" fill="#FFFFFF"/><circle cx="1135" cy="58" r="5" fill="#FFFFFF"/>
-<rect x="1114" y="68" width="20" height="4" rx="2" fill="#FFFFFF"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <circle cx="722" cy="80" r="4.5" fill="#F0645C"/><circle cx="737" cy="80" r="4.5" fill="#F4B63F"/><circle cx="752" cy="80" r="4.5" fill="#2BB3A8"/>
+  <text x="1128" y="84" font-size="11" fill="#8FA3BF" text-anchor="end" letter-spacing="2">AGENT ORCHESTRATION</text>
+
+  <g stroke="#5AA9E6" stroke-width="2" fill="none" class="flow">
+    <path d="M925 190 L790 132"/><path d="M925 190 L1060 132"/>
+    <path d="M925 190 L790 250"/><path d="M925 190 L1060 250"/>
+  </g>
+  <circle cx="925" cy="190" r="34" fill="#13305A" stroke="#7DD3FC" stroke-width="2"/>
+  <circle cx="925" cy="190" r="44" fill="none" stroke="#7DD3FC" stroke-opacity=".25" class="pulse"/>
+  <text x="925" y="187" font-size="12" fill="#7DD3FC" text-anchor="middle" font-weight="700">AI</text>
+  <text x="925" y="201" font-size="9.5" fill="#E2E8F0" text-anchor="middle" font-weight="600" letter-spacing=".5">ORCHESTRATOR</text>
+
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="740" y="116" width="100" height="32" rx="8" fill="#1B3A66" stroke="#2BB3A8"/><text x="790" y="137" fill="#CFFAF5">Spec agent</text>
+    <rect x="1010" y="116" width="100" height="32" rx="8" fill="#1B3A66" stroke="#9B7BD4"/><text x="1060" y="137" fill="#EDE4FF">Build agent</text>
+    <rect x="740" y="234" width="100" height="32" rx="8" fill="#1B3A66" stroke="#F4B63F"/><text x="790" y="255" fill="#FFF3D6">Eval agent</text>
+    <rect x="1010" y="234" width="100" height="32" rx="8" fill="#1B3A66" stroke="#F0645C"/><text x="1060" y="255" fill="#FFE1DF">Review agent</text>
+  </g>
+  <circle cx="840" cy="132" r="3.5" fill="#2BB3A8" class="pulse"/><circle cx="1010" cy="132" r="3.5" fill="#9B7BD4" class="pulse p2"/>
+  <circle cx="840" cy="250" r="3.5" fill="#F4B63F" class="pulse p3"/><circle cx="1010" cy="250" r="3.5" fill="#F0645C" class="pulse p4"/>
+
+  <line x1="722" y1="290" x2="1128" y2="290" stroke="#2A3F63"/>
+  <g font-size="11" fill="#8FA3BF">
+    <text x="722" y="314">Tests</text><rect class="bar" x="770" y="306" width="120" height="8" rx="4" fill="#2BB3A8"/>
+    <text x="900" y="314" fill="#CFFAF5">passing</text>
+    <text x="722" y="338">Eval</text><rect class="bar" x="770" y="330" width="120" height="8" rx="4" fill="#7DD3FC"/>
+    <text x="900" y="338" fill="#E0F2FE">100%</text>
+    <rect x="990" y="304" width="138" height="38" rx="19" fill="#12324A" stroke="#2BB3A8"/>
+    <text x="1059" y="328" fill="#7EE8DC" text-anchor="middle" font-weight="600" font-size="12">Human approved</text>
+  </g>
 </g>
+
+<!-- professional figure (blazer, presenting the screen) -->
+<ellipse cx="655" cy="478" rx="80" ry="8" fill="#0F2A4A" opacity=".12"/>
+<path d="M632 340 L626 466 L646 466 L654 360 L662 466 L682 466 L680 340 Z" fill="#1E293B"/>
+<path d="M620 462 L650 462 L652 474 L614 474 Q614 466 620 462 Z" fill="#0B1220"/>
+<path d="M658 462 L688 462 Q694 466 694 474 L656 474 Z" fill="#0B1220"/>
+<path d="M610 236 Q616 212 640 208 L672 208 Q696 212 702 236 L696 352 L616 352 Z" fill="url(#blazer)"/>
+<path d="M642 208 L656 252 L670 208 Z" fill="#FFFFFF"/>
+<path d="M651 214 L656 252 L661 214 L656 210 Z" fill="#2B6CB0"/>
+<path d="M640 208 L656 262 L646 230 Z" fill="#2E4A75"/>
+<path d="M672 208 L656 262 L666 230 Z" fill="#2E4A75"/>
+<line x1="656" y1="262" x2="656" y2="350" stroke="#132440" stroke-width="1.5"/>
+<path d="M694 226 Q722 214 744 188 L754 196 Q730 230 700 250 Z" fill="url(#blazer)"/>
+<circle cx="751" cy="190" r="8" fill="#E9B99A"/>
+<path d="M614 232 Q600 278 616 314 L630 306 Q620 276 628 246 Z" fill="url(#blazer)"/>
+<rect x="606" y="300" width="44" height="30" rx="4" fill="#CBD5E1" stroke="#94A3B8"/>
+<circle cx="628" cy="312" r="7" fill="#E9B99A"/>
+<rect x="648" y="184" width="16" height="26" rx="4" fill="#E0AD8E"/>
+<ellipse cx="656" cy="166" rx="25" ry="28" fill="#E9B99A"/>
+<path d="M631 164 Q628 134 656 134 Q684 134 682 160 Q676 146 660 146 Q642 146 636 172 Z" fill="#1F2937"/>
+<circle cx="679" cy="168" r="4" fill="#E0AD8E"/>
 </svg>
