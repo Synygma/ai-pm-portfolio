@@ -1,24 +1,9 @@
 <p align="center">
-  <img src="./assets/logo.svg" alt="Pravin AI Portfolio" width="72%"/>
-</p>
-
-<h1 align="center">Salesforce Developer &middot; AI Product Builder</h1>
-
-<hr/>
-
-<h3 align="center">Building real products with Generative and Agentic AI,<br/>from a clear idea to tested, working software.</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-111111?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/Gemini-111111?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/MCP-111111?style=flat-square" alt="MCP"/>
-  <img src="https://img.shields.io/badge/Salesforce_CPQ-111111?style=flat-square" alt="Salesforce CPQ"/>
-  <img src="https://img.shields.io/badge/IIT_Madras-111111?style=flat-square" alt="IIT Madras"/>
+  <img src="./assets/header.svg" alt="Pravin AI Portfolio. Salesforce Developer and AI Product Builder: building real products with Generative and Agentic AI. Claude Code, Gemini, MCP, Salesforce CPQ, Revenue Cloud. Salesforce Certified Administrator, Platform Developer I, IIT Madras AI-Powered Product Design and Management, Salesforce Trailblazer" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://www.salesforce.com/trailblazer/pravin22"><b>Salesforce Trailblazer</b></a> ·
-  Salesforce Certified Administrator · Platform Developer I · AI-Powered Product Design and Management, IIT Madras
+  <a href="https://www.salesforce.com/trailblazer/pravin22"><b>View my Salesforce Trailblazer profile &rarr;</b></a>
 </p>
 
 <p align="center">
