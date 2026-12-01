@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Hi, I am Pravin: Salesforce Developer, Salesforce CPQ Developer, AI Product Builder" width="100%"/>
+  <img src="./assets/hero.svg" alt="Hi, I am Pravin: Salesforce Developer, CPQ and Revenue Cloud, AI Product Builder" width="100%"/>
 </p>
 
 ## Sections
