@@ -2,7 +2,7 @@
   <img src="./assets/logo.svg" alt="Pravin AI Portfolio" width="72%"/>
 </p>
 
-<h1 align="center">Salesforce CPQ Developer &middot; AI Product Builder</h1>
+<h1 align="center">Salesforce Developer &middot; AI Product Builder</h1>
 
 <hr/>
 
