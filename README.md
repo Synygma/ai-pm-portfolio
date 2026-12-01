@@ -7,7 +7,7 @@
 <h3 align="center"><i>"I don't just use AI. I direct it, test it, and ship with it."</i></h3>
 
 <p align="center">
-  Based in <b>Bengaluru, India</b> &nbsp;·&nbsp; Open to <b>Salesforce Developer</b>, <b>Salesforce CPQ Developer</b> and <b>AI product</b> roles
+  Based in <b>Bengaluru, India</b> &nbsp;·&nbsp; Open to <b>Salesforce Developer</b>, <b>Salesforce CPQ Developer / Revenue Cloud Developer</b> and <b>AI Associate Product Manager</b> roles
 </p>
 
 <p align="center">
