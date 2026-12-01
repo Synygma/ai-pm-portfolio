@@ -54,7 +54,7 @@
 ## The shift
 
 <p align="center">
-  <img src="./assets/shift.svg" alt="The shift. Old way to AI way: weeks to build an app becomes spec first with agents building in approved slices; digging through config by hand becomes agents reading the system and explaining with evidence; untraceable research becomes tagged findings and logged prompts; 'the AI said so' becomes evals, answer keys and a reviewer agent; AI as a black box becomes one job per AI with a human making the call" width="100%"/>
+  <img src="./assets/shift-v2.svg" alt="The shift. Old way to AI way: weeks to build an app becomes spec first with agents building in approved slices; digging through config by hand becomes agents reading the system and explaining with evidence; untraceable research becomes tagged findings and logged prompts; 'the AI said so' becomes evals, answer keys and a reviewer agent; AI as a black box becomes one job per AI with a human making the call" width="100%"/>
 </p>
 
 <p align="center">

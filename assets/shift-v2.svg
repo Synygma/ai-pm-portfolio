@@ -23,35 +23,35 @@
 <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
   <text x="40" y="48" font-size="13" letter-spacing="4" font-weight="700" fill="#2B6CB0">THE SHIFT</text>
   <text x="40" y="78" font-size="21" font-weight="700" fill="#0F2A4A">Software is no longer typed line by line. It is described, built by agents and proven by evals.</text>
-  <text x="230" y="108" font-size="12" letter-spacing="3" font-weight="700" fill="#94A3B8" text-anchor="middle">THE OLD WAY</text>
+  <text x="230" y="108" font-size="12" letter-spacing="3" font-weight="700" fill="#64748B" text-anchor="middle">THE OLD WAY</text>
   <text x="970" y="108" font-size="12" letter-spacing="3" font-weight="700" fill="#7C3AED" text-anchor="middle">HOW I WORK WITH AI</text>
-  <path d="M420,142 C500,142 520,285 530,285" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 6"/>
+  <path d="M420,142 C500,142 520,285 530,285" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 6"/>
 <path d="M670,285 C680,285 700,142 780,142" fill="none" stroke="#2B6CB0" stroke-opacity=".45" stroke-width="1.8"/>
-<circle r="4" fill="#94A3B8"><animateMotion dur="6s" begin="-6.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,142 C500,142 520,285 530,285"/></circle>
-<circle r="5" fill="#2B6CB0"><animateMotion dur="6s" begin="-6.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,142 780,142"/></circle><path d="M420,210 C500,210 520,285 530,285" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 6"/>
+<circle r="4.5" fill="#64748B"><animateMotion dur="6s" begin="-6.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,142 C500,142 520,285 530,285"/></circle>
+<circle r="5" fill="#2B6CB0"><animateMotion dur="6s" begin="-6.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,142 780,142"/></circle><path d="M420,210 C500,210 520,285 530,285" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 6"/>
 <path d="M670,285 C680,285 700,210 780,210" fill="none" stroke="#0EA5A4" stroke-opacity=".45" stroke-width="1.8"/>
-<circle r="4" fill="#94A3B8"><animateMotion dur="6s" begin="-4.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,210 C500,210 520,285 530,285"/></circle>
-<circle r="5" fill="#0EA5A4"><animateMotion dur="6s" begin="-4.8s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,210 780,210"/></circle><path d="M420,278 C500,278 520,285 530,285" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 6"/>
+<circle r="4.5" fill="#64748B"><animateMotion dur="6s" begin="-4.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,210 C500,210 520,285 530,285"/></circle>
+<circle r="5" fill="#0EA5A4"><animateMotion dur="6s" begin="-4.8s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,210 780,210"/></circle><path d="M420,278 C500,278 520,285 530,285" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 6"/>
 <path d="M670,285 C680,285 700,278 780,278" fill="none" stroke="#7C3AED" stroke-opacity=".45" stroke-width="1.8"/>
-<circle r="4" fill="#94A3B8"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,278 C500,278 520,285 530,285"/></circle>
-<circle r="5" fill="#7C3AED"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,278 780,278"/></circle><path d="M420,346 C500,346 520,285 530,285" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 6"/>
+<circle r="4.5" fill="#64748B"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,278 C500,278 520,285 530,285"/></circle>
+<circle r="5" fill="#7C3AED"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,278 780,278"/></circle><path d="M420,346 C500,346 520,285 530,285" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 6"/>
 <path d="M670,285 C680,285 700,346 780,346" fill="none" stroke="#F59E0B" stroke-opacity=".45" stroke-width="1.8"/>
-<circle r="4" fill="#94A3B8"><animateMotion dur="6s" begin="-2.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,346 C500,346 520,285 530,285"/></circle>
-<circle r="5" fill="#F59E0B"><animateMotion dur="6s" begin="-2.4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,346 780,346"/></circle><path d="M420,414 C500,414 520,285 530,285" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 6"/>
+<circle r="4.5" fill="#64748B"><animateMotion dur="6s" begin="-2.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,346 C500,346 520,285 530,285"/></circle>
+<circle r="5" fill="#F59E0B"><animateMotion dur="6s" begin="-2.4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,346 780,346"/></circle><path d="M420,414 C500,414 520,285 530,285" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 6"/>
 <path d="M670,285 C680,285 700,414 780,414" fill="none" stroke="#16A34A" stroke-opacity=".45" stroke-width="1.8"/>
-<circle r="4" fill="#94A3B8"><animateMotion dur="6s" begin="-1.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,414 C500,414 520,285 530,285"/></circle>
+<circle r="4.5" fill="#64748B"><animateMotion dur="6s" begin="-1.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.15;1" calcMode="linear" path="M420,414 C500,414 520,285 530,285"/></circle>
 <circle r="5" fill="#16A34A"><animateMotion dur="6s" begin="-1.2s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.3;1" calcMode="linear" path="M670,285 C680,285 700,414 780,414"/></circle>
-  <rect x="40" y="118" width="380" height="48" rx="12" fill="#F1F4F8" stroke="#E2E8F0"/>
-<circle cx="64" cy="142" r="9" fill="#CBD5E1"/><path d="M60 138 l8 8 M68 138 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-<text x="84" y="147" font-size="14.5" fill="#94A3B8">Weeks to turn an idea into an app</text><rect x="40" y="186" width="380" height="48" rx="12" fill="#F1F4F8" stroke="#E2E8F0"/>
-<circle cx="64" cy="210" r="9" fill="#CBD5E1"/><path d="M60 206 l8 8 M68 206 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-<text x="84" y="215" font-size="14.5" fill="#94A3B8">Digging through config by hand</text><rect x="40" y="254" width="380" height="48" rx="12" fill="#F1F4F8" stroke="#E2E8F0"/>
-<circle cx="64" cy="278" r="9" fill="#CBD5E1"/><path d="M60 274 l8 8 M68 274 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-<text x="84" y="283" font-size="14.5" fill="#94A3B8">Research nobody can trace</text><rect x="40" y="322" width="380" height="48" rx="12" fill="#F1F4F8" stroke="#E2E8F0"/>
-<circle cx="64" cy="346" r="9" fill="#CBD5E1"/><path d="M60 342 l8 8 M68 342 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-<text x="84" y="351" font-size="14.5" fill="#94A3B8">&#8220;The AI said so&#8221;</text><rect x="40" y="390" width="380" height="48" rx="12" fill="#F1F4F8" stroke="#E2E8F0"/>
-<circle cx="64" cy="414" r="9" fill="#CBD5E1"/><path d="M60 410 l8 8 M68 410 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-<text x="84" y="419" font-size="14.5" fill="#94A3B8">AI as a black box</text>
+  <rect x="40" y="118" width="380" height="48" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<circle cx="64" cy="142" r="9" fill="#F87171"/><path d="M60 138 l8 8 M68 138 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="84" y="147" font-size="14.5" font-weight="600" fill="#475569">Weeks to turn an idea into an app</text><rect x="40" y="186" width="380" height="48" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<circle cx="64" cy="210" r="9" fill="#F87171"/><path d="M60 206 l8 8 M68 206 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="84" y="215" font-size="14.5" font-weight="600" fill="#475569">Digging through config by hand</text><rect x="40" y="254" width="380" height="48" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<circle cx="64" cy="278" r="9" fill="#F87171"/><path d="M60 274 l8 8 M68 274 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="84" y="283" font-size="14.5" font-weight="600" fill="#475569">Research nobody can trace</text><rect x="40" y="322" width="380" height="48" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<circle cx="64" cy="346" r="9" fill="#F87171"/><path d="M60 342 l8 8 M68 342 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="84" y="351" font-size="14.5" font-weight="600" fill="#475569">&#8220;The AI said so&#8221;</text><rect x="40" y="390" width="380" height="48" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<circle cx="64" cy="414" r="9" fill="#F87171"/><path d="M60 410 l8 8 M68 410 l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="84" y="419" font-size="14.5" font-weight="600" fill="#475569">AI as a black box</text>
   <g filter="url(#sh)"><rect x="780" y="118" width="380" height="48" rx="12" fill="#FFFFFF"/></g>
 <rect x="780" y="118" width="5" height="48" rx="2.5" fill="#2B6CB0"/>
 <circle cx="806" cy="142" r="9" fill="#2B6CB0" fill-opacity=".15"/><path d="M801.5 142 l3 3 l6 -6.5" fill="none" stroke="#2B6CB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
