@@ -1,6 +1,12 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Pravin Chandurkar: AI-native builder" width="100%"/>
+  <img src="./assets/logo.svg" alt="Pravin AI Portfolio" width="72%"/>
 </p>
+
+<h1 align="center">Salesforce CPQ Developer &middot; AI Product Builder</h1>
+
+<hr/>
+
+<h3 align="center">Building real products with Generative and Agentic AI,<br/>from a clear idea to tested, working software.</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-111111?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
@@ -14,6 +20,34 @@
   <a href="https://www.salesforce.com/trailblazer/pravin22"><b>Salesforce Trailblazer</b></a> ·
   Salesforce Certified Administrator · Platform Developer I · AI-Powered Product Design and Management, IIT Madras
 </p>
+
+<p align="center">
+  <img src="./assets/hero.svg" alt="Hi, I am Pravin: AI-native builder" width="100%"/>
+</p>
+
+## Sections
+
+- [x] The shift: how AI is changing the way software is built
+- [x] How I build with AI
+- [x] Impact in numbers
+- [x] Products I built with AI (6 projects)
+- [x] AI-powered research and strategy (2 projects)
+- [x] My AI toolkit
+- [x] Principles I build by
+
+## Table of Contents
+
+- [The shift](#the-shift)
+- [What I build with AI](#what-i-build-with-ai)
+  - [01 / ParCare](#parcare)
+  - [02 / Product Rule Doctor](#rule-doctor)
+  - [03 / WealthWise](#wealthwise)
+  - [04 / Meri Kahani](#meri-kahani)
+  - [05 / Feedback Wall](#feedback-wall)
+  - [06 / Five AI prototypes](#prototypes)
+- [AI-powered research & strategy](#ai-powered-research--strategy)
+- [My AI toolkit](#my-ai-toolkit)
+- [Principles I build by](#principles-i-build-by)
 
 ---
 
@@ -48,8 +82,9 @@ That is how I work. I turn a business problem into a clear spec, let AI agents d
 
 <br/>
 
-### 01 &nbsp;/&nbsp; ParCare
-*An AI companion that connects families, without watching them.*
+<a id="parcare"></a>
+
+*An AI companion that connects families, without watching them.*
 
 Families living apart worry about an ageing parent, and cameras and trackers feel like surveillance. ParCare gives the adult child and the parent each their own app. The child stays part of the parent's day, and the parent decides what is shared.
 
@@ -63,8 +98,9 @@ Families living apart worry about an ageing parent, and cameras and trackers fee
 
 <br/>
 
-### 02 &nbsp;/&nbsp; Product Rule Doctor
-*A team of AI agents that diagnoses Salesforce CPQ rules.*
+<a id="rule-doctor"></a>
+
+*A team of AI agents that diagnoses Salesforce CPQ rules.*
 
 When a CPQ product rule misbehaves, an admin has to check many connected records by hand. Type `/rule-doctor` and a rule name to get a plain-English diagnosis: what the rule does, what's broken, and how to fix it.
 
@@ -78,8 +114,9 @@ When a CPQ product rule misbehaves, an admin has to check many connected records
 
 <br/>
 
-### 03 &nbsp;/&nbsp; WealthWise
-*An AI investment coach that knows its limits.*
+<a id="wealthwise"></a>
+
+*An AI investment coach that knows its limits.*
 
 An investor's goals, risk profile and portfolio usually sit in different places. WealthWise brings them together, and an AI Coach explains what they mean for that investor.
 
@@ -92,8 +129,9 @@ An investor's goals, risk profile and portfolio usually sit in different places.
 
 <br/>
 
-### 04 &nbsp;/&nbsp; Meri Kahani
-*Bedtime stories where your child is the hero, in your own language.*
+<a id="meri-kahani"></a>
+
+*Bedtime stories where your child is the hero, in your own language.*
 
 Parents enter a few details and get a warm, personal story or rhyming poem in English, Hindi or Marathi, set in a familiar Indian world.
 
@@ -106,8 +144,9 @@ Parents enter a few details and get a warm, personal story or rhyming poem in En
 
 <br/>
 
-### 05 &nbsp;/&nbsp; Feedback Wall
-*A live feedback board, designed first and then built by AI.*
+<a id="feedback-wall"></a>
+
+*A live feedback board, designed first and then built by AI.*
 
 Anyone can post a short note, and it appears instantly for everyone watching.
 
@@ -120,8 +159,9 @@ Anyone can post a short note, and it appears instantly for everyone watching.
 
 <br/>
 
-### 06 &nbsp;/&nbsp; Five AI prototypes
-*Five business problems, each solved with one well-designed prompt.*
+<a id="prototypes"></a>
+
+*Five business problems, each solved with one well-designed prompt.*
 
 In each one, the AI has one clear job and a person makes the final call when the AI is unsure.
 

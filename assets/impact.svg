@@ -1,34 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Impact: 10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100 percent precision and recall on the ParCare AI eval">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#070B1A"/>
-      <stop offset="1" stop-color="#15103A"/>
-    </linearGradient>
-    <linearGradient id="num" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7DD3FC"/>
-      <stop offset="1" stop-color="#C4B5FD"/>
-    </linearGradient>
-    <style>
-      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
-      .tile{fill:#FFFFFF;fill-opacity:.04;stroke:#A78BFA;stroke-opacity:.35}
-    </style>
-  </defs>
-  <rect width="1200" height="170" rx="18" fill="url(#bg)"/>
-  <g class="t" text-anchor="middle">
-    <rect class="tile" x="30" y="25" width="270" height="120" rx="14"/>
-    <text x="165" y="88" font-size="44" font-weight="700" fill="url(#num)">10</text>
-    <text x="165" y="122" font-size="14" fill="#CBD5E1">products built with AI</text>
-
-    <rect class="tile" x="320" y="25" width="270" height="120" rx="14"/>
-    <text x="455" y="88" font-size="44" font-weight="700" fill="url(#num)">3</text>
-    <text x="455" y="122" font-size="14" fill="#CBD5E1">AI agents for Salesforce CPQ</text>
-
-    <rect class="tile" x="610" y="25" width="270" height="120" rx="14"/>
-    <text x="745" y="88" font-size="44" font-weight="700" fill="url(#num)">380</text>
-    <text x="745" y="122" font-size="14" fill="#CBD5E1">automated tests across my apps</text>
-
-    <rect class="tile" x="900" y="25" width="270" height="120" rx="14"/>
-    <text x="1035" y="88" font-size="44" font-weight="700" fill="url(#num)">100%</text>
-    <text x="1035" y="122" font-size="14" fill="#CBD5E1">precision &amp; recall · ParCare AI eval</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100 percent precision and recall on the ParCare AI eval">
+<rect width="1200" height="170" rx="16" fill="#F6F9FD"/>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif"><rect x="30" y="25" width="270" height="120" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
+<rect x="54" y="45" width="34" height="6" rx="3" fill="#2BB3A8"/>
+<text x="54" y="100" font-size="44" font-weight="700" fill="#0F2A4A">10</text>
+<text x="54" y="126" font-size="14" fill="#5B6B82">products built with AI</text><rect x="320" y="25" width="270" height="120" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
+<rect x="344" y="45" width="34" height="6" rx="3" fill="#F0645C"/>
+<text x="344" y="100" font-size="44" font-weight="700" fill="#0F2A4A">3</text>
+<text x="344" y="126" font-size="14" fill="#5B6B82">AI agents for Salesforce CPQ</text><rect x="610" y="25" width="270" height="120" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
+<rect x="634" y="45" width="34" height="6" rx="3" fill="#9B7BD4"/>
+<text x="634" y="100" font-size="44" font-weight="700" fill="#0F2A4A">380</text>
+<text x="634" y="126" font-size="14" fill="#5B6B82">automated tests across my apps</text><rect x="900" y="25" width="270" height="120" rx="14" fill="#FFFFFF" stroke="#DCE5F0"/>
+<rect x="924" y="45" width="34" height="6" rx="3" fill="#F4B63F"/>
+<text x="924" y="100" font-size="44" font-weight="700" fill="#0F2A4A">100%</text>
+<text x="924" y="126" font-size="14" fill="#5B6B82">precision &amp; recall · ParCare AI eval</text></g></svg>
