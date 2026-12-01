@@ -211,7 +211,3 @@
   Open to opportunities in <b>Salesforce CPQ &amp; Revenue Cloud development</b> and <b>AI product building</b>.<br/>
   I bring the platform depth to ship on Salesforce and the AI fluency to make it smarter.
 </p>
-
-<p align="center">
-  <a href="https://www.salesforce.com/trailblazer/pravin22"><b>Salesforce Trailblazer</b></a>
-</p>
