@@ -53,25 +53,16 @@
 
 ## The shift
 
-> **Software used to be written line by line. Now it is described, built by AI agents, and verified by tests and evals.**
-> The scarce skill is no longer typing code. It is **knowing exactly what to build, setting the guardrails, and proving the result is right.**
-
-That is how I work. I turn a business problem into a clear spec, let AI agents do the heavy lifting, and keep humans and evidence in control.
-
-| The old way | How I work with AI |
-|---|---|
-| Weeks to turn an idea into a working app | **A written spec, then Claude Code builds** it in small, approved, tested slices |
-| Manually digging through config to find why something broke | **AI agents read the system and explain it with evidence**, read only |
-| Research summaries nobody can trace | **Every finding tagged** Real / Inferred / Synthesized, every prompt logged |
-| "The AI said so" | **Evals, answer keys and a reviewer agent** that blocks unsupported claims |
-| AI as a black box | **AI scoped to one job**, with confidence shown and a person making the final call |
-
 <p align="center">
-  <img src="./assets/workflow.svg" alt="My AI-native workflow: Intent, Spec, Agents build, Tests and evals, Human approves, Ship" width="100%"/>
+  <img src="./assets/shift.svg" alt="The shift. Old way to AI way: weeks to build an app becomes spec first with agents building in approved slices; digging through config by hand becomes agents reading the system and explaining with evidence; untraceable research becomes tagged findings and logged prompts; 'the AI said so' becomes evals, answer keys and a reviewer agent; AI as a black box becomes one job per AI with a human making the call" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="./assets/impact.svg" alt="10 products built with AI, 3 CPQ AI agents, 380 automated tests, 100% precision and recall on the ParCare AI eval" width="100%"/>
+  <img src="./assets/workflow-v2.svg" alt="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship, with an iterate-until-green loop" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="./assets/impact-v2.svg" alt="Impact in numbers: 10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100% precision and recall on the ParCare AI eval" width="100%"/>
 </p>
 
 ---

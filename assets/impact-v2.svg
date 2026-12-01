@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100 percent precision and recall on the ParCare AI eval">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FAFCFF"/><stop offset="1" stop-color="#EEF3FB"/></linearGradient>
+  <radialGradient id="orb" cx="0.36" cy="0.32" r="0.75">
+    <stop offset="0" stop-color="#C4B5FD"/><stop offset="0.45" stop-color="#7C6CF0"/><stop offset="0.8" stop-color="#3B6FE0"/><stop offset="1" stop-color="#1E3A8A"/>
+  </radialGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8B7CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B7CF6" stop-opacity="0"/></radialGradient>
+  <filter id="sh" x="-15%" y="-15%" width="130%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E3A8A" flood-opacity=".12"/></filter>
+  <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0F2A4A" fill-opacity=".06"/></pattern>
+
+  <style>
+    .o1{animation:m1 9s ease-in-out infinite} .o2{animation:m2 11s ease-in-out infinite} .o3{animation:m1 13s ease-in-out infinite reverse}
+    @keyframes m1{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,20px)}}
+    @keyframes m2{0%,100%{transform:translate(0,0)}50%{transform:translate(-70px,-15px)}}
+  </style>
+</defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<g filter="url(#blur)" opacity=".55">
+  <circle class="o1" cx="200" cy="200" r="90" fill="#A78BFA"/>
+  <circle class="o2" cx="640" cy="60" r="80" fill="#7DD3FC"/>
+  <circle class="o3" cx="1020" cy="210" r="90" fill="#FCD34D"/>
+</g>
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <text x="40" y="28" font-size="12" letter-spacing="4" font-weight="700" fill="#2B6CB0">IMPACT IN NUMBERS</text>
+  <g filter="url(#sh)"><rect x="30" y="40" width="270" height="190" rx="18" fill="#FFFFFF" fill-opacity=".9" stroke="#DCE5F0"/></g>
+<circle cx="108" cy="140" r="46" fill="none" stroke="#2B6CB0" stroke-opacity=".12" stroke-width="9"/>
+<circle cx="108" cy="140" r="46" fill="none" stroke="#2B6CB0" stroke-width="9" stroke-linecap="round"
+  stroke-dasharray="289.0" stroke-dashoffset="289.0" transform="rotate(-90 108 140)">
+  <animate attributeName="stroke-dashoffset" values="289.0;0;0;289.0" keyTimes="0;.35;.85;1" dur="5s" begin="-5.00s" repeatCount="indefinite"/>
+</circle>
+<circle r="6" fill="#2B6CB0"><animateMotion dur="5s" begin="-5.00s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;.35;.85;1" calcMode="linear"
+  path="M108,94 a46,46 0 1,1 -0.01,0"/></circle>
+<text x="108" y="149" font-size="30" font-weight="800" fill="#0F2A4A" text-anchor="middle">10</text>
+<text x="180" y="128" font-size="15" font-weight="700" fill="#0F2A4A">products built</text>
+<text x="180" y="150" font-size="13" fill="#5B6B82">with AI</text>
+<rect x="180" y="166" width="34" height="5" rx="2.5" fill="#2B6CB0"/><g filter="url(#sh)"><rect x="320" y="40" width="270" height="190" rx="18" fill="#FFFFFF" fill-opacity=".9" stroke="#DCE5F0"/></g>
+<circle cx="398" cy="140" r="46" fill="none" stroke="#7C3AED" stroke-opacity=".12" stroke-width="9"/>
+<circle cx="398" cy="140" r="46" fill="none" stroke="#7C3AED" stroke-width="9" stroke-linecap="round"
+  stroke-dasharray="289.0" stroke-dashoffset="289.0" transform="rotate(-90 398 140)">
+  <animate attributeName="stroke-dashoffset" values="289.0;0;0;289.0" keyTimes="0;.35;.85;1" dur="5s" begin="-4.65s" repeatCount="indefinite"/>
+</circle>
+<circle r="6" fill="#7C3AED"><animateMotion dur="5s" begin="-4.65s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;.35;.85;1" calcMode="linear"
+  path="M398,94 a46,46 0 1,1 -0.01,0"/></circle>
+<text x="398" y="149" font-size="30" font-weight="800" fill="#0F2A4A" text-anchor="middle">3</text>
+<text x="470" y="128" font-size="15" font-weight="700" fill="#0F2A4A">AI agents for</text>
+<text x="470" y="150" font-size="13" fill="#5B6B82">Salesforce CPQ</text>
+<rect x="470" y="166" width="34" height="5" rx="2.5" fill="#7C3AED"/><g filter="url(#sh)"><rect x="610" y="40" width="270" height="190" rx="18" fill="#FFFFFF" fill-opacity=".9" stroke="#DCE5F0"/></g>
+<circle cx="688" cy="140" r="46" fill="none" stroke="#0EA5A4" stroke-opacity=".12" stroke-width="9"/>
+<circle cx="688" cy="140" r="46" fill="none" stroke="#0EA5A4" stroke-width="9" stroke-linecap="round"
+  stroke-dasharray="289.0" stroke-dashoffset="289.0" transform="rotate(-90 688 140)">
+  <animate attributeName="stroke-dashoffset" values="289.0;0;0;289.0" keyTimes="0;.35;.85;1" dur="5s" begin="-4.30s" repeatCount="indefinite"/>
+</circle>
+<circle r="6" fill="#0EA5A4"><animateMotion dur="5s" begin="-4.30s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;.35;.85;1" calcMode="linear"
+  path="M688,94 a46,46 0 1,1 -0.01,0"/></circle>
+<text x="688" y="149" font-size="26" font-weight="800" fill="#0F2A4A" text-anchor="middle">380</text>
+<text x="760" y="128" font-size="15" font-weight="700" fill="#0F2A4A">automated tests</text>
+<text x="760" y="150" font-size="13" fill="#5B6B82">across my apps</text>
+<rect x="760" y="166" width="34" height="5" rx="2.5" fill="#0EA5A4"/><g filter="url(#sh)"><rect x="900" y="40" width="270" height="190" rx="18" fill="#FFFFFF" fill-opacity=".9" stroke="#DCE5F0"/></g>
+<circle cx="978" cy="140" r="46" fill="none" stroke="#F59E0B" stroke-opacity=".12" stroke-width="9"/>
+<circle cx="978" cy="140" r="46" fill="none" stroke="#F59E0B" stroke-width="9" stroke-linecap="round"
+  stroke-dasharray="289.0" stroke-dashoffset="289.0" transform="rotate(-90 978 140)">
+  <animate attributeName="stroke-dashoffset" values="289.0;0;0;289.0" keyTimes="0;.35;.85;1" dur="5s" begin="-3.95s" repeatCount="indefinite"/>
+</circle>
+<circle r="6" fill="#F59E0B"><animateMotion dur="5s" begin="-3.95s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;.35;.85;1" calcMode="linear"
+  path="M978,94 a46,46 0 1,1 -0.01,0"/></circle>
+<text x="978" y="149" font-size="26" font-weight="800" fill="#0F2A4A" text-anchor="middle">100%</text>
+<text x="1050" y="128" font-size="15" font-weight="700" fill="#0F2A4A">precision &amp; recall</text>
+<text x="1050" y="150" font-size="13" fill="#5B6B82">ParCare AI eval</text>
+<rect x="1050" y="166" width="34" height="5" rx="2.5" fill="#F59E0B"/>
+</g>
+</svg>
