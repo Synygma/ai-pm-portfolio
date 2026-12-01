@@ -10,8 +10,27 @@
   <img src="./assets/hero.svg" alt="Hi, I am Pravin: Salesforce Developer, CPQ and Revenue Cloud, AI Product Builder" width="100%"/>
 </p>
 
+## About me
+
+I'm a **Salesforce Developer** focused on **Salesforce CPQ and Quote-to-Cash**, and an **AI product builder**. I completed the AI-Powered Product Design and Management program at **IIT Madras**.
+
+My work sits where enterprise platforms meet modern AI:
+
+- **On Salesforce:** I configure and extend CPQ: product bundles, product and price rules, lookup queries, discount logic, quote templates, subscriptions and contracts.
+- **With AI:** I design products and direct AI agents to build them. Every build starts with a clear spec and guardrails and ends with tests and evals that prove the result.
+- **In between:** I build AI agents for Salesforce CPQ itself, tools that read a live configuration and explain what is happening, with evidence.
+
+**What I bring to a team**
+
+- **From problem to working product:** I turn a business need into a clear spec, then into tested software.
+- **Responsible AI by default:** consent, read-only modes, human approval and honest limits are part of the design, not added later.
+- **Clear communication:** I explain technical work in plain language that business, product and engineering teams can all act on.
+
+---
+
 ## Sections
 
+- [x] About me
 - [x] The shift: how AI is changing the way software is built
 - [x] How I build with AI
 - [x] Impact in numbers
@@ -22,6 +41,7 @@
 
 ## Table of Contents
 
+- [About me](#about-me)
 - [The shift](#the-shift)
 - [What I build with AI](#what-i-build-with-ai)
   - [01 / ParCare](#parcare)
