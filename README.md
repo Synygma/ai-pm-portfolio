@@ -22,13 +22,31 @@
 
 ## About me
 
-I'm a **Salesforce Developer** focused on **Salesforce CPQ and Quote-to-Cash**, and an **AI product builder**. I completed the AI-Powered Product Design and Management program at **IIT Madras**.
+I'm a **Salesforce Developer** specialising in **Salesforce CPQ and Quote-to-Cash**, and an **AI product builder** trained in AI-Powered Product Design and Management at **IIT Madras**. I combine platform depth with modern AI: I build on Salesforce, and I build AI that makes Salesforce work easier to understand and faster to deliver.
 
-My work sits where enterprise platforms meet modern AI:
+### Salesforce Developer
 
-- **On Salesforce:** I configure and extend CPQ: product bundles, product and price rules, lookup queries, discount logic, quote templates, subscriptions and contracts.
-- **With AI:** I design products and direct AI agents to build them. Every build starts with a clear spec and guardrails and ends with tests and evals that prove the result.
-- **In between:** I build AI agents for Salesforce CPQ itself, tools that read a live configuration and explain what is happening, with evidence.
+- **Enterprise delivery:** Sales Cloud support and enhancements for a multi-region industrial automation client, with **11 regions in a single org**.
+- **Development:** Apex classes and triggers, Lightning Web Components, Flows, SOQL and SOSL, and validation rules.
+- **Platform and security:** custom objects, record types, page layouts and Lightning pages. Profiles, roles, permission sets and sharing settings across regions.
+- **Delivery and support:** Agile Scrum delivery from user stories, deployments across Dev, QA, UAT and Production, production support and root-cause analysis with debug logs.
+- **Platform quality:** found and reported **3 bugs in Salesforce Spring '26 release features**, logged by Salesforce as W-21948648, W-21931984 and W-21948220.
+
+### Salesforce CPQ Developer
+
+- **Product configuration:** bundles, features and options, option constraints, configuration attributes, and custom actions with search filters.
+- **Product rules:** selection, validation, alert and filter rules, with summary variables that compare quantities across options.
+- **Pricing:** price books, price rules with value and formula actions, lookup-query pricing from custom tables, partner discounts, and block, cost-plus and percent-of-total pricing.
+- **Quote documents:** quote templates with HTML sections, line-item columns, conditional printing and conditional terms.
+- **Lifecycle:** subscription products, quoting and contract creation.
+- **Troubleshooting:** quote calculation errors traced through Apex job logs and SOQL, covering CPQ permission set licences, package permission sets and field access.
+
+### AI Product Builder
+
+- **Products:** five AI products and five AI prototypes, each taken from a clear idea to a tested build (see [What I build with AI](#what-i-build-with-ai)).
+- **AI agents for Salesforce CPQ:** **Option Explainer** explains why a bundle option is enabled or disabled, **Spares Advisor** suggests due spare parts from the installed base, and **Product Rule Doctor** diagnoses broken product rules with 12 automated checks.
+- **How I work:** spec-first development with Claude Code, skills, sub-agents and MCP (including Salesforce DX MCP). Every result is backed by tests, evals and human approval.
+- **Product thinking:** user research, personas, market analysis, pricing and go-to-market, from the IIT Madras program and capstone.
 
 **What I bring to a team**
 
