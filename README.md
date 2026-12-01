@@ -22,7 +22,7 @@
 
 ## About me
 
-I'm a **Salesforce Developer** specialising in **Salesforce CPQ and Quote-to-Cash**, and an **AI product builder** trained in AI-Powered Product Design and Management at **IIT Madras**. I combine platform depth with modern AI: I build on Salesforce, and I build AI that makes Salesforce work easier to understand and faster to deliver.
+I'm a **Salesforce Developer** specialising in **Sales Cloud, Salesforce CPQ and Quote-to-Cash**, and an **AI product builder** trained in AI-Powered Product Design and Management at **IIT Madras**. I combine platform depth with modern AI: I build on Salesforce, and I build AI that makes Salesforce work easier to understand and faster to deliver.
 
 ### Salesforce Developer
 
