@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://www.salesforce.com/trailblazer/pravin22"><b>Salesforce Trailblazer</b></a> ·
-  Salesforce Certified Administrator · Platform Developer I
+  Salesforce Certified Administrator · Platform Developer I · AI-Powered Product Design and Management, IIT Madras
 </p>
 
 ---
