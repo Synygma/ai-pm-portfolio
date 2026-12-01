@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="My AI-native workflow: Intent, Spec and guardrails, Agents build, Tests and evals, Human approves, Ship">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#070B1A"/>
+      <stop offset="1" stop-color="#15103A"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E2550"/>
+      <stop offset="1" stop-color="#11163A"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .c{fill:url(#card);stroke:#A78BFA;stroke-opacity:.5}
+      .hl{stroke:#7DD3FC;stroke-opacity:1;animation:glow 6s ease-in-out infinite}
+      .s1{animation-delay:0s}.s2{animation-delay:1s}.s3{animation-delay:2s}.s4{animation-delay:3s}.s5{animation-delay:4s}.s6{animation-delay:5s}
+      .link{stroke:#7DD3FC;stroke-width:2.5;stroke-dasharray:5 9;fill:none;animation:dash 1.6s linear infinite}
+      @keyframes dash{to{stroke-dashoffset:-28}}
+      @keyframes glow{0%,100%{stroke-opacity:.15}8%,16%{stroke-opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="250" rx="18" fill="url(#bg)"/>
+  <text class="t" x="40" y="44" font-size="14" letter-spacing="3" fill="#7DD3FC">HOW I BUILD WITH AI</text>
+
+  <g class="t" text-anchor="middle">
+    <path class="link" d="M200 140 H220 M390 140 H410 M580 140 H600 M770 140 H790 M960 140 H980"/>
+
+    <rect class="c" x="40" y="70" width="160" height="140" rx="14"/>
+    <rect class="hl s1" x="40" y="70" width="160" height="140" rx="14" fill="none"/>
+    <text x="120" y="112" font-size="30">💡</text>
+    <text x="120" y="148" font-size="17" font-weight="700" fill="#F8FAFC">Intent</text>
+    <text x="120" y="172" font-size="12" fill="#94A3B8">Problem in plain</text>
+    <text x="120" y="188" font-size="12" fill="#94A3B8">English + real users</text>
+
+    <rect class="c" x="230" y="70" width="160" height="140" rx="14"/>
+    <rect class="hl s2" x="230" y="70" width="160" height="140" rx="14" fill="none"/>
+    <text x="310" y="112" font-size="30">📐</text>
+    <text x="310" y="148" font-size="17" font-weight="700" fill="#F8FAFC">Spec</text>
+    <text x="310" y="172" font-size="12" fill="#94A3B8">Scope, data model,</text>
+    <text x="310" y="188" font-size="12" fill="#94A3B8">AI guardrails</text>
+
+    <rect class="c" x="420" y="70" width="160" height="140" rx="14"/>
+    <rect class="hl s3" x="420" y="70" width="160" height="140" rx="14" fill="none"/>
+    <text x="500" y="112" font-size="30">🤖</text>
+    <text x="500" y="148" font-size="17" font-weight="700" fill="#F8FAFC">Agents build</text>
+    <text x="500" y="172" font-size="12" fill="#94A3B8">Claude Code, skills,</text>
+    <text x="500" y="188" font-size="12" fill="#94A3B8">sub-agents, MCP tools</text>
+
+    <rect class="c" x="610" y="70" width="160" height="140" rx="14"/>
+    <rect class="hl s4" x="610" y="70" width="160" height="140" rx="14" fill="none"/>
+    <text x="690" y="112" font-size="30">🧪</text>
+    <text x="690" y="148" font-size="17" font-weight="700" fill="#F8FAFC">Tests &amp; evals</text>
+    <text x="690" y="172" font-size="12" fill="#94A3B8">Unit, end-to-end,</text>
+    <text x="690" y="188" font-size="12" fill="#94A3B8">AI answer keys</text>
+
+    <rect class="c" x="800" y="70" width="160" height="140" rx="14"/>
+    <rect class="hl s5" x="800" y="70" width="160" height="140" rx="14" fill="none"/>
+    <text x="880" y="112" font-size="30">🧑‍⚖️</text>
+    <text x="880" y="148" font-size="17" font-weight="700" fill="#F8FAFC">Human approves</text>
+    <text x="880" y="172" font-size="12" fill="#94A3B8">Every change reviewed,</text>
+    <text x="880" y="188" font-size="12" fill="#94A3B8">every prompt logged</text>
+
+    <rect class="c" x="990" y="70" width="170" height="140" rx="14"/>
+    <rect class="hl s6" x="990" y="70" width="170" height="140" rx="14" fill="none"/>
+    <text x="1075" y="112" font-size="30">🚀</text>
+    <text x="1075" y="148" font-size="17" font-weight="700" fill="#F8FAFC">Ship</text>
+    <text x="1075" y="172" font-size="12" fill="#94A3B8">Working, documented,</text>
+    <text x="1075" y="188" font-size="12" fill="#94A3B8">honest about limits</text>
+  </g>
+</svg>
