@@ -43,6 +43,8 @@ My work sits where enterprise platforms meet modern AI:
 
 - [About me](#about-me)
 - [The shift](#the-shift)
+- [How I build with AI](#how-i-build-with-ai)
+- [Impact in numbers](#impact-in-numbers)
 - [What I build with AI](#what-i-build-with-ai)
   - [01 / ParCare](#parcare)
   - [02 / Product Rule Doctor](#rule-doctor)
