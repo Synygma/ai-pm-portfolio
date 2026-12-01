@@ -59,6 +59,15 @@ I treat AI as a team I direct, not a tool I chat with. Every product follows the
   <img src="./assets/workflow-v2.svg" alt="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship, with an iterate-until-green loop" width="100%"/>
 </p>
 
+## Impact in numbers
+
+Each number below is measured and comes from the projects in this portfolio, not an estimate.
+
+- **10 products built with AI:** five full products (ParCare, Product Rule Doctor, WealthWise, Meri Kahani, Feedback Wall) and five AI prototypes (SunQuote AI, Ticket Triage, GradeX, SparkBox, InvoiceIQ). Each one went from idea to a working build.
+- **3 AI agents for Salesforce CPQ:** Option Explainer (explains why a bundle option is enabled or disabled), Spares Advisor (suggests due or missing spare parts from the installed base) and Product Rule Doctor (diagnoses broken product rules). All three are read only and back every answer with data.
+- **380 automated tests:** 273 unit and 65 end-to-end tests in ParCare, plus 42 in Feedback Wall. They run on every change, so new work never silently breaks old work.
+- **100% precision and recall:** ParCare's AI day reader was tested on a 36-item answer key. It found every check-in it should have (recall) and added none it shouldn't have (precision).
+
 <p align="center">
   <img src="./assets/impact-v2.svg" alt="Impact in numbers: 10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100% precision and recall on the ParCare AI eval" width="100%"/>
 </p>
