@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Pravin AI Portfolio. Salesforce Developer and AI Product Builder: building real products with Generative and Agentic AI. Claude Code, Gemini, MCP, Salesforce CPQ, Revenue Cloud. Salesforce Certified Administrator, Platform Developer I, IIT Madras AI-Powered Product Design and Management, Salesforce Trailblazer" width="100%"/>
+  <a href="#about-me"><img src="./assets/header.svg" alt="Pravin AI Portfolio. Salesforce Developer and AI Product Builder: building real products with Generative and Agentic AI. Claude Code, Gemini, MCP, Salesforce CPQ, Revenue Cloud. Salesforce Certified Administrator, Platform Developer I, IIT Madras AI-Powered Product Design and Management, Salesforce Trailblazer" width="100%"/></a>
 </p>
 
 <br/>
@@ -17,7 +17,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Hi, I am Pravin: Salesforce Developer, CPQ and Revenue Cloud, AI Product Builder" width="100%"/>
+  <a href="#what-i-build-with-ai"><img src="./assets/hero.svg" alt="Hi, I am Pravin: Salesforce Developer, CPQ and Revenue Cloud, AI Product Builder" width="100%"/></a>
 </p>
 
 ## About me
@@ -89,7 +89,7 @@ I'm a **Salesforce Developer** specialising in **Sales Cloud, Salesforce CPQ and
 ## The shift
 
 <p align="center">
-  <img src="./assets/shift-v2.svg" alt="The shift. Old way to AI way: weeks to build an app becomes spec first with agents building in approved slices; digging through config by hand becomes agents reading the system and explaining with evidence; untraceable research becomes tagged findings and logged prompts; 'the AI said so' becomes evals, answer keys and a reviewer agent; AI as a black box becomes one job per AI with a human making the call" width="100%"/>
+  <a href="#how-i-build-with-ai"><img src="./assets/shift-v2.svg" alt="The shift. Old way to AI way: weeks to build an app becomes spec first with agents building in approved slices; digging through config by hand becomes agents reading the system and explaining with evidence; untraceable research becomes tagged findings and logged prompts; 'the AI said so' becomes evals, answer keys and a reviewer agent; AI as a black box becomes one job per AI with a human making the call" width="100%"/></a>
 </p>
 
 ## How I build with AI
@@ -106,7 +106,7 @@ I treat AI as a team I direct, not a tool I chat with. Every product follows the
 > **Why this matters:** AI makes building faster, but speed without proof creates risk. This loop keeps the speed and adds evidence, so the people using the product can trust it.
 
 <p align="center">
-  <img src="./assets/workflow-v2.svg" alt="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship, with an iterate-until-green loop" width="100%"/>
+  <a href="#how-i-build-with-ai"><img src="./assets/workflow-v2.svg" alt="How I build with AI: Intent, Spec, Agents build, Tests and evals, Human approves, Ship, with an iterate-until-green loop" width="100%"/></a>
 </p>
 
 ## Impact in numbers
@@ -119,7 +119,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 - **100% precision and recall:** ParCare's AI day reader was tested on a 36-item answer key. It found every check-in it should have (recall) and added none it shouldn't have (precision).
 
 <p align="center">
-  <img src="./assets/impact-v2.svg" alt="Impact in numbers: 10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100% precision and recall on the ParCare AI eval" width="100%"/>
+  <a href="#impact-in-numbers"><img src="./assets/impact-v2.svg" alt="Impact in numbers: 10 products built with AI, 3 AI agents for Salesforce CPQ, 380 automated tests, 100% precision and recall on the ParCare AI eval" width="100%"/></a>
 </p>
 
 ---
@@ -129,7 +129,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <p align="center"><i>I love building with AI because it turns "what if…" into a working product.<br/>Every project below started with one clear idea. I designed the product and its guardrails, AI did the heavy lifting, and tests proved the result.</i></p>
 
 <a id="parcare"></a>
-<p align="center"><img src="./assets/cards/card-parcare.svg" alt="Project 01 ParCare: an AI companion that connects families, without watching them" width="100%"/></p>
+<p align="center"><a href="./parcare/README2.0.md"><img src="./assets/cards/card-parcare.svg" alt="Project 01 ParCare: an AI companion that connects families, without watching them" width="100%"/></a></p>
 
 **ParCare** is a consent-first, two-app product that helps an adult child stay part of an ageing parent's day, without cameras, trackers or surveillance. It was my capstone for the AI Product Management program at IIT Madras.
 
@@ -146,7 +146,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <br/>
 
 <a id="rule-doctor"></a>
-<p align="center"><img src="./assets/cards/card-rule-doctor.svg" alt="Project 02 Product Rule Doctor: a team of AI agents that diagnoses Salesforce CPQ rules" width="100%"/></p>
+<p align="center"><a href="./product-rule-doctor"><img src="./assets/cards/card-rule-doctor.svg" alt="Project 02 Product Rule Doctor: a team of AI agents that diagnoses Salesforce CPQ rules" width="100%"/></a></p>
 
 **Product Rule Doctor** is a read-only, multi-agent diagnostic for Salesforce CPQ. It explains why a product rule is misbehaving, in plain English, with evidence.
 
@@ -163,7 +163,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <br/>
 
 <a id="wealthwise"></a>
-<p align="center"><img src="./assets/cards/card-wealthwise.svg" alt="Project 03 WealthWise: an AI investment coach that knows its limits" width="100%"/></p>
+<p align="center"><a href="./wealthwise"><img src="./assets/cards/card-wealthwise.svg" alt="Project 03 WealthWise: an AI investment coach that knows its limits" width="100%"/></a></p>
 
 **WealthWise** is an AI-powered personal investment assistant for Indian retail investors. It brings their goals, risk profile and portfolio together in one place.
 
@@ -179,7 +179,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <br/>
 
 <a id="meri-kahani"></a>
-<p align="center"><img src="./assets/cards/card-meri-kahani.svg" alt="Project 04 Meri Kahani: bedtime stories where your child is the hero, in your own language" width="100%"/></p>
+<p align="center"><a href="./meri-kahani/docs"><img src="./assets/cards/card-meri-kahani.svg" alt="Project 04 Meri Kahani: bedtime stories where your child is the hero, in your own language" width="100%"/></a></p>
 
 **Meri Kahani** ("My Story") is a mobile-first website that creates a personalised bedtime story with the child as the hero, in English, Hindi or Marathi.
 
@@ -195,7 +195,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <br/>
 
 <a id="feedback-wall"></a>
-<p align="center"><img src="./assets/cards/card-feedback-wall.svg" alt="Project 05 Feedback Wall: a live feedback board, designed first and then built by AI" width="100%"/></p>
+<p align="center"><a href="./feedback-wall"><img src="./assets/cards/card-feedback-wall.svg" alt="Project 05 Feedback Wall: a live feedback board, designed first and then built by AI" width="100%"/></a></p>
 
 **Feedback Wall** is a public, real-time board where anyone can post a short note with an optional 1–5 rating, and everyone sees it appear instantly. No sign-up is needed.
 
@@ -211,7 +211,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <br/>
 
 <a id="prototypes"></a>
-<p align="center"><img src="./assets/cards/card-prototypes.svg" alt="Project 06 Five AI prototypes: five business problems, each solved with one well-designed prompt" width="100%"/></p>
+<p align="center"><a href="#prototypes"><img src="./assets/cards/card-prototypes.svg" alt="Project 06 Five AI prototypes: five business problems, each solved with one well-designed prompt" width="100%"/></a></p>
 
 **Five AI prototypes**, each built from a single, well-structured prompt on a no-code platform. In every one, the AI has one clear job, roles and access are designed first, and a person makes the final call when the AI is unsure.
 
@@ -230,7 +230,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 ## AI-powered research & strategy
 
 <a id="persona"></a>
-<p align="center"><img src="./assets/cards/card-persona.svg" alt="Project 07 Consumer Persona Research: flight booking on travel apps, analysed with Claude" width="100%"/></p>
+<p align="center"><a href="#persona"><img src="./assets/cards/card-persona.svg" alt="Project 07 Consumer Persona Research: flight booking on travel apps, analysed with Claude" width="100%"/></a></p>
 
 **Consumer Persona Research** studies how people book flights on online travel apps, using a real user interview as the primary evidence.
 
@@ -245,7 +245,7 @@ Each number below is measured and comes from the projects in this portfolio, not
 <br/>
 
 <a id="market"></a>
-<p align="center"><img src="./assets/cards/card-market.svg" alt="Project 08 Market Intelligence Lovable.dev: what is holding back a fast-growing AI app builder" width="100%"/></p>
+<p align="center"><a href="./MiniProject_FINAL_UPLOAD_Lovable_Report.pdf"><img src="./assets/cards/card-market.svg" alt="Project 08 Market Intelligence Lovable.dev: what is holding back a fast-growing AI app builder" width="100%"/></a></p>
 
 **Market Intelligence: Lovable.dev** is a market and competitive analysis of one of the fastest-growing AI app builders.
 
